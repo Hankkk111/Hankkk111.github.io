@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yubin Wang — Computer Science</title>
+<meta name="description" content="Yubin Wang · Computer Science student portfolio" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">YW<span class="nav-brand-dot">.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO / "MONITOR" ============ -->
+<header class="monitor" id="top">
+  <div class="monitor-inner">
+    <div class="monitor-topline">
+      <span class="dot dot-live"></span>
+      <span>CANDIDATE STATUS · OPEN TO SUMMER INTERNSHIPS</span>
+    </div>
+
+    <h1 class="monitor-name">Yubin Wang</h1>
+    <p class="monitor-role">Computer Science Student</p>
+
+    <svg class="pulse-line" viewBox="0 0 900 120" preserveAspectRatio="none" aria-hidden="true">
+      <polyline id="pulsePath" points="0,60 120,60 145,60 160,20 175,100 190,60 220,60 900,60"
+        fill="none" stroke="url(#pulseGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <defs>
+        <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#35E0C0" stop-opacity="0.15"/>
+          <stop offset="45%" stop-color="#35E0C0" stop-opacity="1"/>
+          <stop offset="100%" stop-color="#35E0C0" stop-opacity="0.15"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <div class="monitor-readouts">
+      <div class="readout">
+        <span class="readout-label">FOCUS</span>
+        <span class="readout-value">Java · Backend · REST APIs</span>
+      </div>
+      <div class="readout">
+        <span class="readout-label">STUDYING</span>
+        <span class="readout-value" id="uniField">Computer Science, University of Auckland</span>
+      </div>
+      <div class="readout">
+        <span class="readout-label">LOCATION</span>
+        <span class="readout-value">Auckland, New Zealand</span>
+      </div>
+    </div>
+
+    <div class="monitor-actions">
+      <a class="btn btn-primary" href="mailto:wwomen361@gmail.com">Email me</a>
+      <a class="btn btn-ghost" id="githubLink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" id="resumeLink" href="#" target="_blank" rel="noopener">Resume ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow">01 · About</p>
+      <h2 class="section-title">Building software that solves real problems.</h2>
+      <p class="section-body">
+        I'm a Computer Science student who enjoys working through problems methodically — from object-oriented
+        design in Java to data structures and algorithms in Python. I like projects where I can trace a feature
+        from a real need all the way down to clean, working code. I'm currently looking for a summer software
+        internship where I can learn from experienced developers and contribute to a real, in-production codebase.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow">02 · Skills</p>
+      <h2 class="section-title">What I work with</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-card-label">LANGUAGES</span>
+          <ul class="skill-tags">
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>HTML / CSS</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-card-label">JAVA &amp; OOP</span>
+          <ul class="skill-tags">
+            <li>Inheritance &amp; Polymorphism</li>
+            <li>Collections / ArrayList</li>
+            <li>Exception Handling</li>
+            <li>Stream API</li>
+            <li>Enums &amp; Interfaces</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-card-label">DATA STRUCTURES</span>
+          <ul class="skill-tags">
+            <li>Linked Lists</li>
+            <li>Trees &amp; BSTs</li>
+            <li>Hash Tables</li>
+            <li>Heaps / Priority Queues</li>
+            <li>Sorting &amp; Recursion</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-card-label">TOOLS &amp; PRACTICES</span>
+          <ul class="skill-tags">
+            <li>Git &amp; GitHub</li>
+            <li>REST API design</li>
+            <li>Agile / Scrum basics</li>
+            <li>Debugging &amp; testing</li>
+          </ul>
+        </div>
+      </div>
+      <p class="skills-note">— currently deepening: cloud platforms (AWS/Azure), SQL databases, and Linux/Bash —</p>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow">03 · Projects</p>
+      <h2 class="section-title">Selected work</h2>
+
+      <div class="project-list">
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>Class Bell — Course Reminder Web App</h3>
+            <span class="project-tag">Java</span>
+          </div>
+          <p class="project-desc">
+            A self-built web app for tracking a weekly class schedule, showing a live countdown to the next
+            class, and generating time-aware suggestions (e.g. flagging tight gaps between classes or long
+            free blocks). Backend is pure Java using <code>com.sun.net.httpserver</code> — no frameworks —
+            with a hand-written REST API and file-based persistence. Frontend is vanilla HTML/CSS/JS
+            rendering a weekly timetable grid with a live "current time" indicator.
+          </p>
+          <ul class="project-stack">
+            <li>Java</li><li>REST API design</li><li>HTTP server internals</li><li>Vanilla JS</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link" data-placeholder="github-repo-1">Source code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>Tic-Tac-Toe — Unbeatable AI (Minimax)</h3>
+            <span class="project-tag">Python</span>
+          </div>
+          <p class="project-desc">
+            A console Tic-Tac-Toe game where the computer opponent uses the minimax algorithm to search the
+            full game tree and always play optimally, so it can never lose. Built with clean separation between
+            board rules, the recursive AI logic, and I/O handling.
+          </p>
+          <ul class="project-stack">
+            <li>Python</li><li>Minimax / Game Trees</li><li>Recursion</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Hankkk111/tic-tac-toe-ai" class="project-link" target="_blank" rel="noopener">Source code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>Snake</h3>
+            <span class="project-tag">Java</span>
+          </div>
+          <p class="project-desc">
+            A classic Snake game built with plain Java and Swing — no external libraries or game engine.
+            Implements the game loop with a Swing Timer, keyboard input handling, and collision detection
+            for walls, food, and the snake's own body.
+          </p>
+          <ul class="project-stack">
+            <li>Java</li><li>Swing / GUI</li><li>OOP design</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Hankkk111/snake-java" class="project-link" target="_blank" rel="noopener">Source code ↗</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="projects-note">More projects on <a id="projectsGithub" href="#" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-contact" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow">04 · Contact</p>
+      <h2 class="section-title">Let's talk.</h2>
+      <p class="section-body">
+        I'm actively applying for summer software internships. If you'd like to reach out about
+        an opportunity, or just want to talk about a project, send me a message.
+      </p>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:wwomen361@gmail.com">
+          <span class="contact-label">EMAIL</span>
+          <span class="contact-value">wwomen361@gmail.com</span>
+        </a>
+        <a class="contact-item" id="linkedinLink" href="#" target="_blank" rel="noopener">
+          <span class="contact-label">LINKEDIN</span>
+          <span class="contact-value">Add your LinkedIn URL</span>
+        </a>
+        <a class="contact-item" id="githubLink2" href="#" target="_blank" rel="noopener">
+          <span class="contact-label">GITHUB</span>
+          <span class="contact-value">Add your GitHub URL</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Yubin Wang · Built with plain HTML / CSS / JS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
