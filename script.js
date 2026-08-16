@@ -2,7 +2,7 @@ const CONFIG = {
   github: "https://github.com/Hankkk111",
   linkedin: "",
   resume: "resume.pdf",
-  classBellRepo: null,
+  classBellRepo: "https://github.com/Hankkk111/class-bell",
 };
 
 function applyConfig() {
