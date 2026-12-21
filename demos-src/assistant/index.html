@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Knowledge Assistant, browser demo</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<style>body { margin: 0; display: grid; grid-template: auto 1fr / minmax(0, 1fr); min-height: 100vh; background: #12151c; } #root > div { min-height: 100% !important; } #root form input { min-width: 0; } html:root { --font-serif: "Source Serif 4", Georgia, serif; } #root form { position: sticky; bottom: 0; background: #12151c; } .demo-note #ideas { display: flex; flex-wrap: wrap; gap: 6px; }</style>
+</head>
+<body>
+<div class="demo-note"><p>The project’s real chat page, searching short notes about me. This version matches words in your browser and quotes what it finds. The full version uses AWS Bedrock to understand meaning and write the answer.</p>
+<div id="ideas"><button type="button">What does Hank do now?</button><button type="button">How do you stop double bookings?</button><button type="button">What did the rain data show?</button><button type="button">How does the full version work?</button></div></div>
+<div id="root"></div>
+<script type="module" src="/main.jsx"></script>
+</body>
+</html>

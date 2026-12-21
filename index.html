@@ -1,246 +1,563 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-NZ">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Yubin Wang — Computer Science</title>
-<meta name="description" content="Yubin Wang · Computer Science student portfolio" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hank Wang, software developer and data analyst in Auckland</title>
+<meta name="description" content="Hank Wang is a software developer and data analyst in Auckland, New Zealand. SQL and Python data pipelines, analysis and dashboards, plus backend services and web apps in C#, Java and TypeScript.">
+<link rel="canonical" href="https://hankkk111.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hank Wang, software developer and data analyst in Auckland">
+<meta property="og:description" content="Data pipelines, analysis and dashboards, and the web apps that put them to use. Source code and tests to read.">
+<meta property="og:url" content="https://hankkk111.github.io/">
+<meta property="og:image" content="https://hankkk111.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hank Wang",
+  "alternateName": "Yubin Wang",
+  "jobTitle": ["AI / Data Analyst", "Software Developer"],
+  "url": "https://hankkk111.github.io/",
+  "email": "mailto:wanghaohankza@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Auckland", "addressCountry": "NZ" },
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Auckland" },
+  "knowsAbout": ["Data analysis", "SQL", "Python", "Data modelling", "Dashboards", "C#", ".NET", "Java", "Spring Boot", "TypeScript", "Node.js", "React", "AWS", "Terraform"],
+  "sameAs": ["https://www.linkedin.com/in/hank-wang-nz", "https://github.com/Hankkk111"]
+}
+</script>
 </head>
 <body>
+<script>document.documentElement.classList.add("js")</script>
+<a class="skip" href="#work">Skip to projects</a>
 
-<nav class="navbar">
-  <div class="nav-inner">
-    <a href="#top" class="nav-brand">YW<span class="nav-brand-dot">.</span></a>
-    <div class="nav-links">
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="#top">Hank Wang</a>
+    <nav aria-label="Main">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
-
-<!-- ============ HERO / "MONITOR" ============ -->
-<header class="monitor" id="top">
-  <div class="monitor-inner">
-    <div class="monitor-topline">
-      <span class="dot dot-live"></span>
-      <span>CANDIDATE STATUS · OPEN TO SUMMER INTERNSHIPS</span>
-    </div>
-
-    <h1 class="monitor-name">Yubin Wang</h1>
-    <p class="monitor-role">Computer Science Student</p>
-
-    <svg class="pulse-line" viewBox="0 0 900 120" preserveAspectRatio="none" aria-hidden="true">
-      <polyline id="pulsePath" points="0,60 120,60 145,60 160,20 175,100 190,60 220,60 900,60"
-        fill="none" stroke="url(#pulseGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <defs>
-        <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#35E0C0" stop-opacity="0.15"/>
-          <stop offset="45%" stop-color="#35E0C0" stop-opacity="1"/>
-          <stop offset="100%" stop-color="#35E0C0" stop-opacity="0.15"/>
-        </linearGradient>
-      </defs>
-    </svg>
-
-    <div class="monitor-readouts">
-      <div class="readout">
-        <span class="readout-label">FOCUS</span>
-        <span class="readout-value">Java · Backend · REST APIs</span>
-      </div>
-      <div class="readout">
-        <span class="readout-label">STUDYING</span>
-        <span class="readout-value" id="uniField">Computer Science, University of Auckland</span>
-      </div>
-      <div class="readout">
-        <span class="readout-label">LOCATION</span>
-        <span class="readout-value">Auckland, New Zealand</span>
-      </div>
-    </div>
-
-    <div class="monitor-actions">
-      <a class="btn btn-primary" href="mailto:wwomen361@gmail.com">Email me</a>
-      <a class="btn btn-ghost" id="githubLink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
-      <a class="btn btn-ghost" id="resumeLink" href="#" target="_blank" rel="noopener">Resume ↗</a>
-    </div>
+    </nav>
   </div>
 </header>
 
-<main>
+<main id="top">
 
-  <!-- ============ ABOUT ============ -->
-  <section class="section" id="about">
-    <div class="section-inner">
-      <p class="eyebrow">01 · About</p>
-      <h2 class="section-title">Building software that solves real problems.</h2>
-      <p class="section-body">
-        I'm a Computer Science student who enjoys working through problems methodically — from object-oriented
-        design in Java to data structures and algorithms in Python. I like projects where I can trace a feature
-        from a real need all the way down to clean, working code. I'm currently looking for a summer software
-        internship where I can learn from experienced developers and contribute to a real, in-production codebase.
-      </p>
+<section class="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <svg class="scene" viewBox="0 0 1600 700"><defs><radialGradient id="halo"><stop offset="0" class="h0"/><stop offset=".35" class="h1"/><stop offset="1" class="h2"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#dfe8ff" stop-opacity=".55"/><stop offset="1" stop-color="#dfe8ff" stop-opacity="0"/></radialGradient></defs><g id="sun"><circle r="330" fill="url(#halo)"/><circle r="37" class="disc"/></g><g class="clouds"><path class="cl" data-x="880" data-y="190" data-s="0.62" transform="translate(880 190) scale(0.62)" d="M0 40h210a26 26 0 0 0-14-49 44 44 0 0 0-80-18 34 34 0 0 0-56 16A28 28 0 0 0 0 40z"/><path class="cl" data-x="1230" data-y="262" data-s="0.8" transform="translate(1230 262) scale(0.8)" d="M0 40h210a26 26 0 0 0-14-49 44 44 0 0 0-80-18 34 34 0 0 0-56 16A28 28 0 0 0 0 40z"/><path class="cl" data-x="1420" data-y="90" data-s="1.15" transform="translate(1420 90) scale(1.15)" d="M0 40h210a26 26 0 0 0-14-49 44 44 0 0 0-80-18 34 34 0 0 0-56 16A28 28 0 0 0 0 40z"/><path class="cl" data-x="-330" data-y="300" data-s="0.8" transform="translate(-330 300) scale(0.8)" d="M0 40h210a26 26 0 0 0-14-49 44 44 0 0 0-80-18 34 34 0 0 0-56 16A28 28 0 0 0 0 40z"/></g><g class="p1"><path class="hill" d="M1180 560C1290 520 1380 506 1480 498s170-32 280-22 240-6 420 20 420 40 420 64z"/><path class="hill" d="M-1000 560C-700 530-420 520-220 524S120 512 300 526s220 18 420 34z"/></g><g class="p2"><rect class="b1" x="760" y="500" width="39" height="60"/><rect class="b1" x="804" y="482" width="51" height="78"/><rect class="b1" x="855" y="443" width="46" height="117"/><rect class="b1" x="869" y="431" width="16" height="13"/><rect class="b1" x="901" y="386" width="30" height="174"/><rect class="b1" x="910" y="374" width="10" height="13"/><rect class="b1" x="931" y="413" width="52" height="147"/><rect class="b1" x="982" y="378" width="37" height="182"/><rect class="b1" x="1019" y="323" width="51" height="237"/><rect class="b1" x="1035" y="311" width="18" height="13"/><rect class="b1" x="1070" y="334" width="29" height="226"/><rect class="b1" x="1079" y="322" width="10" height="13"/><rect class="b1" x="1100" y="403" width="41" height="157"/><rect class="b1" x="1141" y="383" width="37" height="177"/><rect class="b1" x="1178" y="407" width="28" height="153"/><rect class="b1" x="1186" y="395" width="10" height="13"/><rect class="b1" x="1206" y="416" width="29" height="144"/><rect class="b1" x="1214" y="404" width="10" height="13"/><rect class="b1" x="1235" y="442" width="47" height="118"/><rect class="b1" x="1284" y="475" width="29" height="85"/><rect class="b1" x="1292" y="463" width="10" height="13"/><rect class="b1" x="1313" y="497" width="37" height="63"/><rect class="b1" x="1324" y="485" width="13" height="13"/></g><g class="p3"><rect class="b2" x="790" y="493" width="40" height="67"/><rect class="b2" x="802" y="481" width="14" height="13"/><path class="win w0" d="M796 515h4v6h-4zM814 515h4v6h-4zM796 528h4v6h-4z"/><path class="win w5" d="M805 541h4v6h-4z"/><rect class="b2" x="832" y="456" width="31" height="104"/><rect class="b2" x="842" y="444" width="11" height="13"/><path class="win w0" d="M847 465h4v6h-4zM838 478h4v6h-4zM847 491h4v6h-4zM847 504h4v6h-4zM838 530h4v6h-4z"/><rect class="b2" x="863" y="461" width="51" height="99"/><path class="win w2" d="M905 470h4v6h-4zM905 483h4v6h-4zM878 509h4v6h-4zM869 535h4v6h-4zM905 548h4v6h-4z"/><path class="win w0" d="M878 470h4v6h-4zM878 483h4v6h-4zM878 496h4v6h-4zM887 522h4v6h-4zM896 522h4v6h-4zM896 535h4v6h-4z"/><rect class="b2" x="915" y="422" width="50" height="138"/><rect class="b2" x="929" y="410" width="17" height="13"/><path class="win w1" d="M956 431h4v6h-4zM920 444h4v6h-4zM929 444h4v6h-4zM938 457h4v6h-4zM947 535h4v6h-4zM920 548h4v6h-4z"/><path class="win w0" d="M929 431h4v6h-4zM938 431h4v6h-4zM929 457h4v6h-4zM947 457h4v6h-4zM956 457h4v6h-4zM947 483h4v6h-4zM920 496h4v6h-4zM938 496h4v6h-4zM956 496h4v6h-4zM938 509h4v6h-4zM947 509h4v6h-4zM938 535h4v6h-4zM938 548h4v6h-4z"/><rect class="b2" x="969" y="424" width="44" height="136"/><path class="win w1" d="M984 433h4v6h-4zM1002 433h4v6h-4zM984 459h4v6h-4zM993 472h4v6h-4zM975 485h4v6h-4zM984 485h4v6h-4zM975 524h4v6h-4zM1002 524h4v6h-4zM993 537h4v6h-4z"/><path class="win w2" d="M975 446h4v6h-4zM993 459h4v6h-4zM993 485h4v6h-4zM975 498h4v6h-4zM984 498h4v6h-4zM984 524h4v6h-4zM993 524h4v6h-4zM1002 537h4v6h-4z"/><rect class="b2" x="1015" y="396" width="39" height="164"/><path class="win w1" d="M1021 405h4v6h-4zM1021 418h4v6h-4zM1039 431h4v6h-4zM1030 457h4v6h-4zM1039 457h4v6h-4zM1030 496h4v6h-4zM1030 522h4v6h-4zM1030 535h4v6h-4zM1039 548h4v6h-4z"/><path class="win w2" d="M1039 405h4v6h-4zM1021 444h4v6h-4zM1021 470h4v6h-4zM1021 496h4v6h-4zM1021 509h4v6h-4zM1039 522h4v6h-4z"/><rect class="b2" x="1056" y="429" width="40" height="131"/><path class="win w3" d="M1080 439h4v6h-4zM1062 452h4v6h-4zM1071 491h4v6h-4zM1062 504h4v6h-4zM1080 504h4v6h-4zM1071 530h4v6h-4z"/><path class="win w5" d="M1071 439h4v6h-4zM1062 478h4v6h-4zM1062 491h4v6h-4zM1071 517h4v6h-4zM1080 517h4v6h-4zM1080 530h4v6h-4zM1071 543h4v6h-4zM1080 543h4v6h-4z"/><rect class="b2" x="1101" y="420" width="60" height="140"/><path class="win w1" d="M1115 430h4v6h-4zM1133 430h4v6h-4zM1151 430h4v6h-4zM1142 443h4v6h-4zM1115 456h4v6h-4zM1151 456h4v6h-4zM1106 521h4v6h-4zM1142 521h4v6h-4zM1124 534h4v6h-4zM1133 534h4v6h-4zM1106 547h4v6h-4z"/><path class="win w4" d="M1124 430h4v6h-4zM1115 443h4v6h-4zM1133 443h4v6h-4zM1106 469h4v6h-4zM1151 469h4v6h-4zM1133 495h4v6h-4zM1151 495h4v6h-4zM1106 508h4v6h-4zM1115 508h4v6h-4zM1133 521h4v6h-4zM1151 534h4v6h-4z"/><rect class="b2" x="1166" y="445" width="32" height="115"/><path class="win w0" d="M1189 455h4v6h-4zM1171 468h4v6h-4zM1171 494h4v6h-4zM1171 520h4v6h-4zM1180 520h4v6h-4zM1189 520h4v6h-4zM1189 546h4v6h-4z"/><path class="win w3" d="M1171 546h4v6h-4z"/><rect class="b2" x="1200" y="461" width="45" height="99"/><path class="win w0" d="M1205 471h4v6h-4zM1232 497h4v6h-4zM1223 523h4v6h-4zM1214 536h4v6h-4z"/><path class="win w4" d="M1232 471h4v6h-4zM1232 484h4v6h-4zM1214 510h4v6h-4zM1223 510h4v6h-4zM1205 523h4v6h-4zM1205 536h4v6h-4z"/><rect class="b2" x="1247" y="497" width="45" height="63"/><rect class="b2" x="1260" y="485" width="16" height="13"/><path class="win w1" d="M1270 532h4v6h-4z"/><path class="win w5" d="M1252 519h4v6h-4zM1252 532h4v6h-4zM1252 545h4v6h-4z"/><rect class="b2" x="1297" y="510" width="47" height="50"/><path class="win w5" d="M1311 533h4v6h-4zM1329 533h4v6h-4z"/><path class="win w4" d="M1302 520h4v6h-4zM1311 520h4v6h-4z"/></g><g class="p4"><circle class="lamp" cx="1098" cy="226" r="120" fill="url(#glow)"/><path class="tw" d="M1089 560L1092 250h12L1107 560z"/><path class="ts" d="M1099 560V250h5L1107 560z"/><path class="tw" d="M1090 560L1078 560L1091 500z"/><path class="tw" d="M1106 560L1118 560L1105 500z"/><path class="tw" d="M1091 262l-17-22h48l-17 22z"/><rect class="tw" x="1070" y="226" width="56" height="14" rx="3"/><rect class="tr" x="1072" y="219" width="52" height="7"/><rect class="tw" x="1075" y="207" width="46" height="12" rx="2"/><path class="ts" d="M1108 207h11a2 2 0 0 1 2 2v10h-13zM1108 226h15a3 3 0 0 1 3 3v8l-6 3h-12z"/><path class="tw" d="M1083 207l5-13h20l5 13z"/><rect class="tw" x="1092" y="150" width="12" height="46"/><rect class="tw" x="1089" y="146" width="18" height="6"/><rect class="tw" x="1094.5" y="96" width="7" height="52"/><rect class="tw" x="1096.5" y="44" width="3" height="54"/><circle class="tb" cx="1098" cy="43" r="3.4"/></g><g class="p5"><rect class="b3" x="690" y="529" width="58" height="31"/><rect class="b3" x="707" y="517" width="20" height="13"/><path class="win w4" d="M696 539h4v6h-4zM705 539h4v6h-4z"/><rect class="b3" x="748" y="518" width="34" height="42"/><path class="win w2" d="M762 527h4v6h-4zM771 527h4v6h-4zM753 540h4v6h-4zM762 540h4v6h-4zM771 540h4v6h-4z"/><rect class="b3" x="782" y="524" width="64" height="36"/><path class="win w2" d="M787 534h4v6h-4zM823 547h4v6h-4z"/><path class="win w4" d="M823 534h4v6h-4zM832 534h4v6h-4z"/><rect class="b3" x="847" y="512" width="40" height="48"/><path class="win w2" d="M853 534h4v6h-4z"/><path class="win w0" d="M853 547h4v6h-4zM862 547h4v6h-4z"/><rect class="b3" x="892" y="498" width="55" height="62"/><path class="win w3" d="M898 508h4v6h-4zM916 521h4v6h-4zM934 521h4v6h-4zM907 547h4v6h-4z"/><path class="win w1" d="M925 508h4v6h-4zM898 534h4v6h-4zM916 534h4v6h-4zM934 547h4v6h-4z"/><rect class="b3" x="947" y="477" width="69" height="83"/><path class="win w0" d="M1007 487h4v6h-4zM980 500h4v6h-4zM962 513h4v6h-4zM953 526h4v6h-4zM998 526h4v6h-4z"/><path class="win w3" d="M962 500h4v6h-4zM971 500h4v6h-4zM998 500h4v6h-4zM1007 500h4v6h-4zM971 513h4v6h-4zM989 513h4v6h-4zM1007 526h4v6h-4zM953 539h4v6h-4zM962 539h4v6h-4zM980 539h4v6h-4z"/><rect class="b3" x="1018" y="471" width="70" height="89"/><path class="win w0" d="M1024 480h4v6h-4zM1033 480h4v6h-4zM1078 480h4v6h-4zM1051 506h4v6h-4zM1069 506h4v6h-4zM1078 532h4v6h-4z"/><path class="win w2" d="M1042 480h4v6h-4zM1024 493h4v6h-4zM1069 493h4v6h-4zM1078 493h4v6h-4zM1042 506h4v6h-4zM1078 506h4v6h-4zM1051 519h4v6h-4zM1024 532h4v6h-4zM1051 532h4v6h-4zM1069 532h4v6h-4zM1042 545h4v6h-4z"/><rect class="b3" x="1090" y="437" width="52" height="123"/><path class="win w1" d="M1114 446h4v6h-4zM1123 459h4v6h-4zM1096 485h4v6h-4zM1114 524h4v6h-4zM1114 550h4v6h-4z"/><path class="win w4" d="M1105 446h4v6h-4zM1096 459h4v6h-4zM1114 459h4v6h-4zM1132 485h4v6h-4zM1096 498h4v6h-4zM1105 511h4v6h-4zM1123 511h4v6h-4zM1132 524h4v6h-4zM1096 537h4v6h-4zM1123 537h4v6h-4zM1105 550h4v6h-4zM1132 550h4v6h-4z"/><rect class="b3" x="1145" y="461" width="47" height="99"/><path class="win w5" d="M1177 470h4v6h-4zM1159 496h4v6h-4zM1168 522h4v6h-4zM1177 522h4v6h-4zM1159 535h4v6h-4z"/><path class="win w0" d="M1150 470h4v6h-4zM1150 483h4v6h-4zM1168 483h4v6h-4zM1150 496h4v6h-4zM1150 509h4v6h-4zM1150 522h4v6h-4zM1159 522h4v6h-4zM1168 535h4v6h-4z"/><rect class="b3" x="1197" y="491" width="55" height="69"/><path class="win w5" d="M1230 500h4v6h-4zM1212 513h4v6h-4zM1239 513h4v6h-4zM1239 526h4v6h-4zM1221 539h4v6h-4z"/><path class="win w1" d="M1221 526h4v6h-4zM1203 539h4v6h-4zM1239 539h4v6h-4z"/><rect class="b3" x="1252" y="508" width="42" height="52"/><path class="win w5" d="M1285 518h4v6h-4zM1285 531h4v6h-4z"/><path class="win w1" d="M1267 531h4v6h-4zM1267 544h4v6h-4z"/><rect class="b3" x="1294" y="513" width="54" height="47"/><path class="win w4" d="M1299 536h4v6h-4zM1326 549h4v6h-4z"/><path class="win w5" d="M1308 536h4v6h-4zM1308 549h4v6h-4zM1317 549h4v6h-4z"/></g><rect class="b3" x="650" y="553" width="720" height="9"/><path class="br" stroke-width="6" d="M1356 545.0 L1386 532.2 L1416 521.5 L1446 512.9 L1476 506.4 L1506 501.9 L1536 499.5 L1566 499.1 L1596 500.8 L1626 504.6 L1656 510.5 L1686 518.4 L1716 528.4 L1746 540.5"/><path class="br" stroke-width="5" d="M1436 509.6 L1448 497.8 L1460 487.2 L1472 477.9 L1484 469.9 L1496 463.1 L1508 457.5 L1520 453.1 L1532 450.0 L1544 448.2 L1556 447.6 L1568 448.2 L1580 450.0 L1592 453.1 L1604 457.5 L1616 463.1 L1628 469.9 L1640 477.9 L1652 487.2 L1664 497.8 L1676 509.6"/><path class="br" stroke-width="1.8" d="M1436 515.6V509.6M1460 509.6V487.2M1484 505.0V469.9M1508 501.6V457.5M1532 499.7V450.0M1556 499.0V447.6M1580 499.7V450.0M1604 501.6V457.5M1628 505.0V469.9M1652 509.6V487.2M1676 515.6V509.6M1436 515.6 L1460 487.2 L1484 505.0 L1508 457.5 L1532 499.7 L1556 447.6 L1580 499.7 L1604 457.5 L1628 505.0 L1652 487.2 L1676 515.6"/><path class="bp" d="M1365 562L1367 542h6L1375 562z"/><path class="bp" d="M1431 562L1433 519h6L1441 562z"/><path class="bp" d="M1671 562L1673 519h6L1681 562z"/><path class="bp" d="M1737 562L1739 542h6L1747 562z"/><g class="cars"><path class="go" d="M1356 540.0 L1376 531.3 L1396 523.4 L1416 516.5 L1436 510.6 L1456 505.5 L1476 501.4 L1496 498.1 L1516 495.8 L1536 494.5 L1556 494.0 L1576 494.5 L1596 495.8 L1616 498.1 L1636 501.4 L1656 505.5 L1676 510.6 L1696 516.5 L1716 523.4 L1736 531.3 L1756 540.0"/><path class="come" d="M1356 537.0 L1376 528.3 L1396 520.4 L1416 513.5 L1436 507.6 L1456 502.5 L1476 498.4 L1496 495.1 L1516 492.8 L1536 491.5 L1556 491.0 L1576 491.5 L1596 492.8 L1616 495.1 L1636 498.4 L1656 502.5 L1676 507.6 L1696 513.5 L1716 520.4 L1736 528.3 L1756 537.0"/></g><rect class="sea" x="-1200" y="560" width="4400" height="400"/><path class="gl" d="M739 606h23v2.2h-23zM1782 637h66v2.6h-66zM1537 626h92v2.4h-92zM133 635h68v2.6h-68zM2122 657h127v2.9h-127zM1076 671h151v3.1h-151zM1314 628h117v2.5h-117zM1107 581h68v1.8h-68zM1206 678h80v3.2h-80zM1881 646h90v2.7h-90zM2038 621h81v2.4h-81zM1365 583h70v1.8h-70zM835 627h21v2.5h-21zM863 593h28v2.0h-28zM1202 650h129v2.8h-129zM-431 667h93v3.0h-93zM1135 613h26v2.3h-26zM410 610h69v2.2h-69zM2019 578h26v1.8h-26zM958 628h84v2.5h-84zM1945 629h87v2.5h-87zM443 650h113v2.8h-113zM942 606h16v2.2h-16zM748 580h29v1.8h-29zM635 618h36v2.3h-36zM1288 686h105v3.3h-105zM2069 696h123v3.4h-123zM1142 658h121v2.9h-121zM409 696h109v3.4h-109zM647 653h32v2.8h-32zM604 689h47v3.3h-47zM1806 610h69v2.2h-69zM-416 612h66v2.2h-66zM1227 602h48v2.1h-48zM874 681h148v3.2h-148zM1785 604h83v2.1h-83zM1203 670h111v3.1h-111zM493 621h71v2.4h-71zM317 659h130v2.9h-130zM-261 663h35v3.0h-35zM672 595h36v2.0h-36zM-354 620h103v2.4h-103zM314 679h57v3.2h-57zM1040 630h63v2.5h-63zM-386 576h48v1.7h-48zM883 592h34v2.0h-34zM-418 662h26v3.0h-26zM1434 623h39v2.4h-39zM2164 673h144v3.1h-144zM1030 691h61v3.4h-61zM1390 588h52v1.9h-52zM514 650h135v2.8h-135zM1656 625h106v2.4h-106zM1591 595h44v2.0h-44zM1916 579h65v1.8h-65zM991 652h35v2.8h-35zM175 591h78v1.9h-78zM141 578h40v1.8h-40zM-177 679h49v3.2h-49zM958 618h58v2.3h-58zM1862 691h84v3.4h-84zM1904 588h47v1.9h-47zM-263 676h111v3.2h-111zM1294 696h80v3.4h-80zM619 584h19v1.8h-19zM543 670h122v3.1h-122zM699 604h62v2.1h-62zM-351 603h25v2.1h-25zM2079 583h65v1.8h-65zM706 672h112v3.1h-112z"/><path class="rf" d="M1089 568h14v4h-14zM1090 579h17v4h-17zM1088 590h20v4h-20zM1091 601h23v4h-23zM1091 612h26v4h-26zM1083 623h29v4h-29zM1080 634h32v4h-32zM1084 645h35v4h-35zM1084 656h38v4h-38zM1083 667h41v4h-41zM1082 678h44v4h-44zM1078 689h47v4h-47z"/><path id="sunref" d="M-8 566h28v3.6h-28zM-18 576h34v3.6h-34zM-17 586h41v3.6h-41zM-29 596h47v3.6h-47zM-18 606h54v3.6h-54zM-35 616h60v3.6h-60zM-28 626h66v3.6h-66zM-31 636h73v3.6h-73zM-33 646h79v3.6h-79zM-45 656h86v3.6h-86zM-46 666h92v3.6h-92zM-58 676h98v3.6h-98zM-46 686h105v3.6h-105zM-54 696h111v3.6h-111z"/><g class="yacht" data-x="560" data-y="612" data-s="0.8" data-f="1" transform="translate(560 612) scale(0.8 0.8)"><g class="bob"><path class="sail" d="M2-8V-92L44-10z"/><path class="jib" d="M-3-12V-80L-30-12z"/><path class="hull" d="M-34-4h80l-10 13h-58z"/></g></g><g class="yacht" data-x="806" data-y="588" data-s="0.42" data-f="-1" transform="translate(806 588) scale(-0.42 0.42)"><g class="bob"><path class="sail" d="M2-8V-92L44-10z"/><path class="jib" d="M-3-12V-80L-30-12z"/><path class="hull" d="M-34-4h80l-10 13h-58z"/></g></g><g class="yacht" data-x="1300" data-y="640" data-s="1.05" data-f="-1" transform="translate(1300 640) scale(-1.05 1.05)"><g class="bob"><path class="sail" d="M2-8V-92L44-10z"/><path class="jib" d="M-3-12V-80L-30-12z"/><path class="hull" d="M-34-4h80l-10 13h-58z"/></g></g><g class="yacht" data-x="1520" data-y="598" data-s="0.5" data-f="1" transform="translate(1520 598) scale(0.5 0.5)"><g class="bob"><path class="sail" d="M2-8V-92L44-10z"/><path class="jib" d="M-3-12V-80L-30-12z"/><path class="hull" d="M-34-4h80l-10 13h-58z"/></g></g></svg>
+  <svg class="branch" viewBox="20 0 420 240" aria-hidden="true" focusable="false"><path d="M430-10C360 40 300 44 236 74S120 150 62 158" class="wood" stroke-width="9"/><path d="M300 46C286 92 296 130 268 178M180 104C150 96 120 70 84 74" class="wood" stroke-width="5"/><path class="l2" transform="translate(404 8) rotate(85)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l2" transform="translate(410 21) rotate(7)" d="M0 0C10-11 24-10 33 0C24 10 10 11 0 0z"/><path class="l2" transform="translate(410 23) rotate(80)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l1" transform="translate(411 22) rotate(94)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(400 23) rotate(288)" d="M0 0C8-10 21-8 28 0C21 8 8 10 0 0z"/><path class="l2" transform="translate(362 42) rotate(346)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l1" transform="translate(365 36) rotate(242)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l3" transform="translate(377 30) rotate(340)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l2" transform="translate(377 40) rotate(105)" d="M0 0C10-12 26-10 34 0C26 10 10 12 0 0z"/><path class="l2" transform="translate(369 35) rotate(149)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l1" transform="translate(329 51) rotate(93)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l2" transform="translate(342 41) rotate(101)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l1" transform="translate(341 47) rotate(243)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l3" transform="translate(334 49) rotate(66)" d="M0 0C9-11 23-9 31 0C23 9 9 11 0 0z"/><path class="l1" transform="translate(342 44) rotate(326)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l1" transform="translate(303 54) rotate(210)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l3" transform="translate(298 69) rotate(165)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l2" transform="translate(296 56) rotate(103)" d="M0 0C10-12 26-10 34 0C26 10 10 12 0 0z"/><path class="l2" transform="translate(313 67) rotate(348)" d="M0 0C11-12 26-11 35 0C26 11 11 12 0 0z"/><path class="l3" transform="translate(300 59) rotate(245)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l1" transform="translate(273 56) rotate(49)" d="M0 0C9-10 23-9 31 0C23 9 9 10 0 0z"/><path class="l2" transform="translate(286 67) rotate(16)" d="M0 0C8-10 21-8 28 0C21 8 8 10 0 0z"/><path class="l1" transform="translate(268 57) rotate(158)" d="M0 0C9-10 21-9 28 0C21 9 9 10 0 0z"/><path class="l1" transform="translate(278 67) rotate(265)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l1" transform="translate(268 67) rotate(210)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l1" transform="translate(292 99) rotate(279)" d="M0 0C9-11 23-9 31 0C23 9 9 11 0 0z"/><path class="l2" transform="translate(291 107) rotate(148)" d="M0 0C8-9 20-8 26 0C20 8 8 9 0 0z"/><path class="l1" transform="translate(283 99) rotate(154)" d="M0 0C9-10 21-9 29 0C21 9 9 10 0 0z"/><path class="l1" transform="translate(290 99) rotate(87)" d="M0 0C9-10 21-9 28 0C21 9 9 10 0 0z"/><path class="l2" transform="translate(293 114) rotate(117)" d="M0 0C11-12 28-11 37 0C28 11 11 12 0 0z"/><path class="l3" transform="translate(291 144) rotate(145)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(278 147) rotate(15)" d="M0 0C9-10 23-9 31 0C23 9 9 10 0 0z"/><path class="l2" transform="translate(280 139) rotate(324)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(285 143) rotate(324)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l2" transform="translate(293 131) rotate(247)" d="M0 0C9-10 22-9 29 0C22 9 9 10 0 0z"/><path class="l3" transform="translate(262 176) rotate(350)" d="M0 0C11-13 28-11 38 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(271 169) rotate(223)" d="M0 0C11-12 26-11 35 0C26 11 11 12 0 0z"/><path class="l3" transform="translate(267 176) rotate(60)" d="M0 0C10-11 25-10 34 0C25 10 10 11 0 0z"/><path class="l1" transform="translate(276 168) rotate(141)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l2" transform="translate(276 179) rotate(316)" d="M0 0C8-9 21-8 27 0C21 8 8 9 0 0z"/><path class="l3" transform="translate(242 90) rotate(316)" d="M0 0C9-10 21-9 28 0C21 9 9 10 0 0z"/><path class="l3" transform="translate(239 76) rotate(202)" d="M0 0C11-12 27-11 35 0C27 11 11 12 0 0z"/><path class="l3" transform="translate(247 86) rotate(250)" d="M0 0C8-9 21-8 27 0C21 8 8 9 0 0z"/><path class="l3" transform="translate(248 80) rotate(50)" d="M0 0C9-10 23-9 30 0C23 9 9 10 0 0z"/><path class="l3" transform="translate(239 78) rotate(125)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l2" transform="translate(217 90) rotate(352)" d="M0 0C9-10 23-9 31 0C23 9 9 10 0 0z"/><path class="l2" transform="translate(210 91) rotate(28)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l1" transform="translate(213 101) rotate(309)" d="M0 0C11-12 26-11 35 0C26 11 11 12 0 0z"/><path class="l2" transform="translate(208 98) rotate(229)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l1" transform="translate(214 89) rotate(60)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l1" transform="translate(184 96) rotate(310)" d="M0 0C9-10 22-9 29 0C22 9 9 10 0 0z"/><path class="l2" transform="translate(186 108) rotate(112)" d="M0 0C10-11 24-10 33 0C24 10 10 11 0 0z"/><path class="l2" transform="translate(187 103) rotate(189)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l3" transform="translate(170 97) rotate(276)" d="M0 0C11-13 28-11 38 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(186 107) rotate(327)" d="M0 0C10-11 24-10 33 0C24 10 10 11 0 0z"/><path class="l2" transform="translate(152 91) rotate(337)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l2" transform="translate(160 89) rotate(51)" d="M0 0C11-12 26-11 35 0C26 11 11 12 0 0z"/><path class="l3" transform="translate(156 86) rotate(156)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l3" transform="translate(156 95) rotate(325)" d="M0 0C9-10 23-9 30 0C23 9 9 10 0 0z"/><path class="l3" transform="translate(159 86) rotate(318)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l2" transform="translate(124 80) rotate(236)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l1" transform="translate(122 84) rotate(189)" d="M0 0C11-12 26-11 35 0C26 11 11 12 0 0z"/><path class="l3" transform="translate(126 81) rotate(343)" d="M0 0C8-9 21-8 28 0C21 8 8 9 0 0z"/><path class="l1" transform="translate(109 78) rotate(357)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l3" transform="translate(112 87) rotate(319)" d="M0 0C9-10 21-9 29 0C21 9 9 10 0 0z"/><path class="l2" transform="translate(88 70) rotate(146)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l3" transform="translate(85 73) rotate(83)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l2" transform="translate(80 72) rotate(289)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l3" transform="translate(83 75) rotate(5)" d="M0 0C8-10 21-8 28 0C21 8 8 10 0 0z"/><path class="l2" transform="translate(86 67) rotate(297)" d="M0 0C9-10 23-9 31 0C23 9 9 10 0 0z"/><path class="l3" transform="translate(168 122) rotate(24)" d="M0 0C11-13 28-11 38 0C28 11 11 13 0 0z"/><path class="l2" transform="translate(160 123) rotate(112)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l1" transform="translate(153 115) rotate(172)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l1" transform="translate(158 122) rotate(108)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l3" transform="translate(155 120) rotate(223)" d="M0 0C10-12 26-10 35 0C26 10 10 12 0 0z"/><path class="l1" transform="translate(139 132) rotate(57)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l3" transform="translate(126 148) rotate(97)" d="M0 0C11-12 27-11 37 0C27 11 11 12 0 0z"/><path class="l3" transform="translate(128 133) rotate(253)" d="M0 0C10-12 26-10 35 0C26 10 10 12 0 0z"/><path class="l2" transform="translate(134 144) rotate(255)" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0z"/><path class="l1" transform="translate(124 136) rotate(199)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l1" transform="translate(105 147) rotate(183)" d="M0 0C9-10 23-9 31 0C23 9 9 10 0 0z"/><path class="l2" transform="translate(95 150) rotate(141)" d="M0 0C10-12 26-10 34 0C26 10 10 12 0 0z"/><path class="l3" transform="translate(88 161) rotate(152)" d="M0 0C8-9 20-8 26 0C20 8 8 9 0 0z"/><path class="l3" transform="translate(104 147) rotate(55)" d="M0 0C8-9 21-8 28 0C21 8 8 9 0 0z"/><path class="l3" transform="translate(99 160) rotate(199)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l3" transform="translate(71 156) rotate(163)" d="M0 0C10-12 26-10 35 0C26 10 10 12 0 0z"/><path class="l3" transform="translate(56 157) rotate(305)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l3" transform="translate(69 156) rotate(325)" d="M0 0C9-10 23-9 30 0C23 9 9 10 0 0z"/><path class="l1" transform="translate(57 165) rotate(266)" d="M0 0C11-12 27-11 36 0C27 11 11 12 0 0z"/><path class="l2" transform="translate(65 155) rotate(238)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l2" transform="translate(358 21) rotate(300)" d="M0 0C11-12 28-11 37 0C28 11 11 12 0 0z"/><path class="l3" transform="translate(350 27) rotate(252)" d="M0 0C10-11 25-10 33 0C25 10 10 11 0 0z"/><path class="l1" transform="translate(350 19) rotate(334)" d="M0 0C8-10 21-8 28 0C21 8 8 10 0 0z"/><path class="l1" transform="translate(354 15) rotate(215)" d="M0 0C9-10 22-9 29 0C22 9 9 10 0 0z"/><path class="l2" transform="translate(342 28) rotate(217)" d="M0 0C8-9 21-8 28 0C21 8 8 9 0 0z"/><path class="l1" transform="translate(401 55) rotate(298)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l3" transform="translate(419 50) rotate(99)" d="M0 0C11-13 28-11 37 0C28 11 11 13 0 0z"/><path class="l1" transform="translate(418 65) rotate(251)" d="M0 0C9-10 21-9 29 0C21 9 9 10 0 0z"/><path class="l2" transform="translate(413 58) rotate(294)" d="M0 0C9-10 22-9 30 0C22 9 9 10 0 0z"/><path class="l1" transform="translate(415 67) rotate(62)" d="M0 0C10-11 24-10 32 0C24 10 10 11 0 0z"/><path class="l1" transform="translate(330 85) rotate(108)" d="M0 0C10-12 26-10 34 0C26 10 10 12 0 0z"/><path class="l2" transform="translate(335 82) rotate(63)" d="M0 0C8-9 20-8 26 0C20 8 8 9 0 0z"/><path class="l3" transform="translate(335 84) rotate(272)" d="M0 0C9-11 23-9 31 0C23 9 9 11 0 0z"/><path class="l2" transform="translate(326 77) rotate(270)" d="M0 0C9-10 21-9 29 0C21 9 9 10 0 0z"/><path class="l3" transform="translate(319 91) rotate(95)" d="M0 0C9-10 22-9 29 0C22 9 9 10 0 0z"/><path class="fl" d="M372 56L396.8 54.4M372 56L389.5 58.8M372 56L394.8 64.9M372 56L391.1 70.7M372 56L384.0 69.3M372 56L382.8 73.6M372 56L376.3 73.8M372 56L375.4 79.5M372 56L370.9 80.7M372 56L366.0 76.7M372 56L359.3 76.7M372 56L357.3 74.7M372 56L354.3 70.3M372 56L351.6 67.0M372 56L354.0 60.8M372 56L352.5 57.5M372 56L347.5 51.5M372 56L353.9 47.6M372 56L358.0 44.1M372 56L354.7 38.5M372 56L362.2 35.8M372 56L367.9 39.0M372 56L371.1 33.4M372 56L375.1 32.5M372 56L376.6 38.0M372 56L381.4 37.4M372 56L386.4 40.3M372 56L390.3 42.1M372 56L393.6 47.8M372 56L389.5 50.9"/><path class="an" d="M396.8 54.4h.1M389.5 58.8h.1M394.8 64.9h.1M391.1 70.7h.1M384.0 69.3h.1M382.8 73.6h.1M376.3 73.8h.1M375.4 79.5h.1M370.9 80.7h.1M366.0 76.7h.1M359.3 76.7h.1M357.3 74.7h.1M354.3 70.3h.1M351.6 67.0h.1M354.0 60.8h.1M352.5 57.5h.1M347.5 51.5h.1M353.9 47.6h.1M358.0 44.1h.1M354.7 38.5h.1M362.2 35.8h.1M367.9 39.0h.1M371.1 33.4h.1M375.1 32.5h.1M376.6 38.0h.1M381.4 37.4h.1M386.4 40.3h.1M390.3 42.1h.1M393.6 47.8h.1M389.5 50.9h.1"/><circle class="fc" cx="372" cy="56" r="6"/><path class="fl" d="M318 30L336.9 29.2M318 30L336.1 34.1M318 30L335.9 38.4M318 30L336.6 42.9M318 30L329.4 44.6M318 30L330.9 51.2M318 30L324.1 46.1M318 30L321.6 53.3M318 30L314.5 54.3M318 30L312.7 46.5M318 30L307.2 50.0M318 30L306.1 43.7M318 30L301.5 42.5M318 30L299.4 38.8M318 30L301.4 34.6M318 30L295.2 29.0M318 30L300.4 26.5M318 30L298.1 21.9M318 30L301.9 16.7M318 30L305.0 13.2M318 30L306.1 11.6M318 30L311.6 9.2M318 30L316.8 12.9M318 30L320.2 6.7M318 30L322.4 13.2M318 30L326.8 12.8M318 30L330.9 15.4M318 30L333.1 19.5M318 30L338.2 20.4M318 30L342.2 25.0"/><path class="an" d="M336.9 29.2h.1M336.1 34.1h.1M335.9 38.4h.1M336.6 42.9h.1M329.4 44.6h.1M330.9 51.2h.1M324.1 46.1h.1M321.6 53.3h.1M314.5 54.3h.1M312.7 46.5h.1M307.2 50.0h.1M306.1 43.7h.1M301.5 42.5h.1M299.4 38.8h.1M301.4 34.6h.1M295.2 29.0h.1M300.4 26.5h.1M298.1 21.9h.1M301.9 16.7h.1M305.0 13.2h.1M306.1 11.6h.1M311.6 9.2h.1M316.8 12.9h.1M320.2 6.7h.1M322.4 13.2h.1M326.8 12.8h.1M330.9 15.4h.1M333.1 19.5h.1M338.2 20.4h.1M342.2 25.0h.1"/><circle class="fc" cx="318" cy="30" r="6"/><path class="fl" d="M268 110L287.0 111.3M268 110L288.9 113.9M268 110L286.1 118.2M268 110L282.4 121.8M268 110L280.1 123.3M268 110L277.7 129.5M268 110L272.2 127.6M268 110L269.5 131.7M268 110L267.2 133.5M268 110L261.6 126.4M268 110L255.0 129.3M268 110L253.5 125.6M268 110L254.3 120.8M268 110L246.2 119.8M268 110L247.9 115.3M268 110L245.5 110.8M268 110L244.9 103.3M268 110L249.2 102.4M268 110L249.9 98.9M268 110L253.1 91.5M268 110L256.6 93.0M268 110L260.4 91.1M268 110L267.3 90.7M268 110L271.9 85.7M268 110L274.6 92.6M268 110L281.6 89.7M268 110L280.4 98.3M268 110L282.7 97.4M268 110L286.7 101.8M268 110L289.3 104.0"/><path class="an" d="M287.0 111.3h.1M288.9 113.9h.1M286.1 118.2h.1M282.4 121.8h.1M280.1 123.3h.1M277.7 129.5h.1M272.2 127.6h.1M269.5 131.7h.1M267.2 133.5h.1M261.6 126.4h.1M255.0 129.3h.1M253.5 125.6h.1M254.3 120.8h.1M246.2 119.8h.1M247.9 115.3h.1M245.5 110.8h.1M244.9 103.3h.1M249.2 102.4h.1M249.9 98.9h.1M253.1 91.5h.1M256.6 93.0h.1M260.4 91.1h.1M267.3 90.7h.1M271.9 85.7h.1M274.6 92.6h.1M281.6 89.7h.1M280.4 98.3h.1M282.7 97.4h.1M286.7 101.8h.1M289.3 104.0h.1"/><circle class="fc" cx="268" cy="110" r="6"/><path class="fl" d="M272 196L294.0 196.6M272 196L292.9 200.5M272 196L287.8 203.6M272 196L286.7 206.5M272 196L288.5 212.2M272 196L282.3 212.8M272 196L279.4 216.4M272 196L275.7 217.8M272 196L271.1 220.6M272 196L266.1 218.4M272 196L261.7 213.6M272 196L259.2 211.2M272 196L254.3 207.7M272 196L254.6 203.6M272 196L254.0 199.5M272 196L249.8 196.1M272 196L250.9 191.4M272 196L255.1 188.3M272 196L254.8 181.5M272 196L256.2 177.1M272 196L262.0 179.0M272 196L265.4 177.6M272 196L269.3 176.7M272 196L273.2 175.2M272 196L277.5 176.8M272 196L282.2 179.4M272 196L288.6 179.6M272 196L290.8 181.6M272 196L287.8 187.9M272 196L289.1 193.8"/><path class="an" d="M294.0 196.6h.1M292.9 200.5h.1M287.8 203.6h.1M286.7 206.5h.1M288.5 212.2h.1M282.3 212.8h.1M279.4 216.4h.1M275.7 217.8h.1M271.1 220.6h.1M266.1 218.4h.1M261.7 213.6h.1M259.2 211.2h.1M254.3 207.7h.1M254.6 203.6h.1M254.0 199.5h.1M249.8 196.1h.1M250.9 191.4h.1M255.1 188.3h.1M254.8 181.5h.1M256.2 177.1h.1M262.0 179.0h.1M265.4 177.6h.1M269.3 176.7h.1M273.2 175.2h.1M277.5 176.8h.1M282.2 179.4h.1M288.6 179.6h.1M290.8 181.6h.1M287.8 187.9h.1M289.1 193.8h.1"/><circle class="fc" cx="272" cy="196" r="6"/><path class="fl" d="M222 70L245.9 68.1M222 70L244.1 72.9M222 70L239.1 77.8M222 70L242.6 83.7M222 70L234.9 83.9M222 70L233.6 89.7M222 70L228.0 86.7M222 70L223.0 87.7M222 70L221.4 87.0M222 70L214.2 88.9M222 70L210.6 88.2M222 70L207.7 83.6M222 70L204.2 83.6M222 70L204.5 79.5M222 70L200.7 73.6M222 70L197.5 70.0M222 70L199.6 65.5M222 70L205.7 63.1M222 70L206.7 59.3M222 70L208.0 56.7M222 70L210.6 52.8M222 70L215.7 47.8M222 70L221.2 50.5M222 70L225.2 46.1M222 70L229.1 46.8M222 70L232.8 48.2M222 70L239.7 52.6M222 70L241.0 57.7M222 70L242.7 60.5M222 70L243.4 66.8"/><path class="an" d="M245.9 68.1h.1M244.1 72.9h.1M239.1 77.8h.1M242.6 83.7h.1M234.9 83.9h.1M233.6 89.7h.1M228.0 86.7h.1M223.0 87.7h.1M221.4 87.0h.1M214.2 88.9h.1M210.6 88.2h.1M207.7 83.6h.1M204.2 83.6h.1M204.5 79.5h.1M200.7 73.6h.1M197.5 70.0h.1M199.6 65.5h.1M205.7 63.1h.1M206.7 59.3h.1M208.0 56.7h.1M210.6 52.8h.1M215.7 47.8h.1M221.2 50.5h.1M225.2 46.1h.1M229.1 46.8h.1M232.8 48.2h.1M239.7 52.6h.1M241.0 57.7h.1M242.7 60.5h.1M243.4 66.8h.1"/><circle class="fc" cx="222" cy="70" r="6"/><path class="fl" d="M170 132L194.4 132.5M170 132L189.4 135.4M170 132L192.6 140.1M170 132L187.8 145.5M170 132L182.9 145.2M170 132L182.1 152.8M170 132L176.7 151.2M170 132L172.8 155.6M170 132L168.9 155.9M170 132L164.7 154.0M170 132L158.9 149.5M170 132L156.6 145.8M170 132L154.6 144.6M170 132L149.6 142.0M170 132L148.2 136.4M170 132L146.9 130.2M170 132L146.0 125.7M170 132L149.7 121.3M170 132L152.7 120.0M170 132L155.1 114.1M170 132L159.8 111.4M170 132L164.6 113.7M170 132L168.4 113.6M170 132L172.4 113.7M170 132L175.8 108.0M170 132L180.7 115.8M170 132L184.4 113.4M170 132L185.2 121.9M170 132L192.1 123.5M170 132L188.8 128.2"/><path class="an" d="M194.4 132.5h.1M189.4 135.4h.1M192.6 140.1h.1M187.8 145.5h.1M182.9 145.2h.1M182.1 152.8h.1M176.7 151.2h.1M172.8 155.6h.1M168.9 155.9h.1M164.7 154.0h.1M158.9 149.5h.1M156.6 145.8h.1M154.6 144.6h.1M149.6 142.0h.1M148.2 136.4h.1M146.9 130.2h.1M146.0 125.7h.1M149.7 121.3h.1M152.7 120.0h.1M155.1 114.1h.1M159.8 111.4h.1M164.6 113.7h.1M168.4 113.6h.1M172.4 113.7h.1M175.8 108.0h.1M180.7 115.8h.1M184.4 113.4h.1M185.2 121.9h.1M192.1 123.5h.1M188.8 128.2h.1"/><circle class="fc" cx="170" cy="132" r="6"/><path class="fl" d="M112 60L129.5 58.8M112 60L134.3 64.5M112 60L129.0 68.0M112 60L125.7 71.0M112 60L124.1 73.9M112 60L122.5 75.3M112 60L116.9 78.1M112 60L115.8 80.5M112 60L110.3 81.5M112 60L104.7 81.5M112 60L101.0 76.4M112 60L99.7 73.1M112 60L98.1 71.0M112 60L93.6 67.0M112 60L88.4 64.2M112 60L93.3 60.3M112 60L91.4 56.5M112 60L95.8 53.1M112 60L94.9 46.0M112 60L97.2 41.4M112 60L100.9 39.2M112 60L106.3 40.4M112 60L110.7 35.7M112 60L112.8 41.9M112 60L117.3 40.1M112 60L123.7 42.3M112 60L126.2 46.0M112 60L127.5 49.0M112 60L129.7 52.6M112 60L131.4 54.3"/><path class="an" d="M129.5 58.8h.1M134.3 64.5h.1M129.0 68.0h.1M125.7 71.0h.1M124.1 73.9h.1M122.5 75.3h.1M116.9 78.1h.1M115.8 80.5h.1M110.3 81.5h.1M104.7 81.5h.1M101.0 76.4h.1M99.7 73.1h.1M98.1 71.0h.1M93.6 67.0h.1M88.4 64.2h.1M93.3 60.3h.1M91.4 56.5h.1M95.8 53.1h.1M94.9 46.0h.1M97.2 41.4h.1M100.9 39.2h.1M106.3 40.4h.1M110.7 35.7h.1M112.8 41.9h.1M117.3 40.1h.1M123.7 42.3h.1M126.2 46.0h.1M127.5 49.0h.1M129.7 52.6h.1M131.4 54.3h.1"/><circle class="fc" cx="112" cy="60" r="6"/><path class="fl" d="M76 92L100.0 92.2M76 92L100.0 96.3M76 92L92.3 100.2M76 92L95.1 107.3M76 92L89.8 109.8M76 92L87.0 110.3M76 92L82.3 113.0M76 92L79.7 115.8M76 92L74.0 109.5M76 92L71.1 108.9M76 92L67.2 107.4M76 92L63.1 106.2M76 92L56.6 104.6M76 92L55.0 102.6M76 92L57.2 95.7M76 92L59.0 90.9M76 92L54.6 87.8M76 92L56.4 84.5M76 92L60.8 79.4M76 92L64.1 77.8M76 92L65.3 69.7M76 92L67.7 70.4M76 92L73.7 74.9M76 92L77.3 69.2M76 92L82.4 71.8M76 92L84.2 75.6M76 92L89.8 76.0M76 92L93.3 80.8M76 92L97.9 81.5M76 92L98.7 87.9"/><path class="an" d="M100.0 92.2h.1M100.0 96.3h.1M92.3 100.2h.1M95.1 107.3h.1M89.8 109.8h.1M87.0 110.3h.1M82.3 113.0h.1M79.7 115.8h.1M74.0 109.5h.1M71.1 108.9h.1M67.2 107.4h.1M63.1 106.2h.1M56.6 104.6h.1M55.0 102.6h.1M57.2 95.7h.1M59.0 90.9h.1M54.6 87.8h.1M56.4 84.5h.1M60.8 79.4h.1M64.1 77.8h.1M65.3 69.7h.1M67.7 70.4h.1M73.7 74.9h.1M77.3 69.2h.1M82.4 71.8h.1M84.2 75.6h.1M89.8 76.0h.1M93.3 80.8h.1M97.9 81.5h.1M98.7 87.9h.1"/><circle class="fc" cx="76" cy="92" r="6"/><path class="fl" d="M64 172L84.9 173.0M64 172L81.6 175.0M64 172L84.8 181.9M64 172L82.7 187.6M64 172L78.0 187.5M64 172L71.7 187.9M64 172L71.0 192.2M64 172L65.9 193.8M64 172L62.9 193.0M64 172L58.8 191.4M64 172L55.1 189.4M64 172L50.2 186.7M64 172L47.9 185.1M64 172L46.1 179.4M64 172L44.1 177.0M64 172L46.7 171.5M64 172L47.0 167.9M64 172L47.6 163.4M64 172L50.6 161.1M64 172L51.2 157.9M64 172L53.3 151.4M64 172L57.6 155.8M64 172L62.6 151.7M64 172L65.7 152.3M64 172L70.2 151.3M64 172L72.7 156.2M64 172L80.6 153.4M64 172L83.0 159.4M64 172L83.3 164.9M64 172L86.7 166.6"/><path class="an" d="M84.9 173.0h.1M81.6 175.0h.1M84.8 181.9h.1M82.7 187.6h.1M78.0 187.5h.1M71.7 187.9h.1M71.0 192.2h.1M65.9 193.8h.1M62.9 193.0h.1M58.8 191.4h.1M55.1 189.4h.1M50.2 186.7h.1M47.9 185.1h.1M46.1 179.4h.1M44.1 177.0h.1M46.7 171.5h.1M47.0 167.9h.1M47.6 163.4h.1M50.6 161.1h.1M51.2 157.9h.1M53.3 151.4h.1M57.6 155.8h.1M62.6 151.7h.1M65.7 152.3h.1M70.2 151.3h.1M72.7 156.2h.1M80.6 153.4h.1M83.0 159.4h.1M83.3 164.9h.1M86.7 166.6h.1"/><circle class="fc" cx="64" cy="172" r="6"/><path class="fl" d="M410 96L433.1 94.5M410 96L431.7 99.4M410 96L431.2 105.5M410 96L429.0 107.9M410 96L420.9 109.5M410 96L419.1 112.9M410 96L416.7 119.9M410 96L413.7 115.9M410 96L407.4 120.7M410 96L403.6 112.0M410 96L400.9 114.1M410 96L393.6 112.5M410 96L390.2 110.1M410 96L387.6 104.6M410 96L391.3 99.6M410 96L387.3 95.1M410 96L392.3 91.0M410 96L391.4 89.4M410 96L393.3 84.8M410 96L394.2 80.8M410 96L400.2 79.6M410 96L402.0 75.9M410 96L406.0 72.5M410 96L411.7 71.9M410 96L415.1 76.5M410 96L421.4 78.2M410 96L425.9 78.0M410 96L428.5 81.0M410 96L427.6 88.2M410 96L428.7 91.6"/><path class="an" d="M433.1 94.5h.1M431.7 99.4h.1M431.2 105.5h.1M429.0 107.9h.1M420.9 109.5h.1M419.1 112.9h.1M416.7 119.9h.1M413.7 115.9h.1M407.4 120.7h.1M403.6 112.0h.1M400.9 114.1h.1M393.6 112.5h.1M390.2 110.1h.1M387.6 104.6h.1M391.3 99.6h.1M387.3 95.1h.1M392.3 91.0h.1M391.4 89.4h.1M393.3 84.8h.1M394.2 80.8h.1M400.2 79.6h.1M402.0 75.9h.1M406.0 72.5h.1M411.7 71.9h.1M415.1 76.5h.1M421.4 78.2h.1M425.9 78.0h.1M428.5 81.0h.1M427.6 88.2h.1M428.7 91.6h.1"/><circle class="fc" cx="410" cy="96" r="6"/><path class="fl" d="M336 112L356.5 112.4M336 112L357.7 116.7M336 112L356.1 122.4M336 112L354.5 124.5M336 112L351.7 130.5M336 112L347.0 130.2M336 112L341.3 130.9M336 112L338.9 133.8M336 112L334.0 135.7M336 112L330.6 130.0M336 112L324.8 130.7M336 112L318.2 128.9M336 112L319.5 124.3M336 112L316.6 120.1M336 112L316.2 115.9M336 112L311.9 110.6M336 112L313.8 106.2M336 112L319.1 103.2M336 112L321.8 100.0M336 112L321.0 97.4M336 112L325.6 96.0M336 112L330.7 94.6M336 112L333.6 92.2M336 112L339.1 94.6M336 112L342.4 92.3M336 112L344.9 94.4M336 112L349.0 97.0M336 112L353.5 99.5M336 112L354.7 103.6M336 112L356.5 108.0"/><path class="an" d="M356.5 112.4h.1M357.7 116.7h.1M356.1 122.4h.1M354.5 124.5h.1M351.7 130.5h.1M347.0 130.2h.1M341.3 130.9h.1M338.9 133.8h.1M334.0 135.7h.1M330.6 130.0h.1M324.8 130.7h.1M318.2 128.9h.1M319.5 124.3h.1M316.6 120.1h.1M316.2 115.9h.1M311.9 110.6h.1M313.8 106.2h.1M319.1 103.2h.1M321.8 100.0h.1M321.0 97.4h.1M325.6 96.0h.1M330.7 94.6h.1M333.6 92.2h.1M339.1 94.6h.1M342.4 92.3h.1M344.9 94.4h.1M349.0 97.0h.1M353.5 99.5h.1M354.7 103.6h.1M356.5 108.0h.1"/><circle class="fc" cx="336" cy="112" r="6"/></svg>
+  <div class="wrap">
+    <h1>Hank Wang</h1>
+    <p class="lead">Software developer and data analyst in Auckland. I turn messy data into answers, and build the pipelines and web apps that put them to use.</p>
+    <p class="actions">
+      <a class="btn" href="#work">See the projects</a>
+      <a class="btn plain" href="assets/Hank-Wang-resume.pdf">Resume (PDF)</a>
+      <a class="btn plain" href="#contact">Get in touch</a>
+    </p>
+    <div class="clock" hidden>
+      <label for="day" id="time">It’s 12:00 pm in Auckland, and so is this sky.</label>
+      <input type="range" id="day" min="0" max="1439" step="1" value="720">
+      <p><button type="button" id="play">Play a whole day</button> <button type="button" id="now" hidden>Back to now</button></p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ SKILLS ============ -->
-  <section class="section section-alt" id="skills">
-    <div class="section-inner">
-      <p class="eyebrow">02 · Skills</p>
-      <h2 class="section-title">What I work with</h2>
+<section class="facts" aria-label="Quick facts">
+  <dl class="wrap">
+    <div><dt>Looking for</dt><dd>Data analyst and software developer roles, from SQL and reporting to backend and full-stack</dd></div>
+    <div><dt>Available full-time</dt><dd>From the end of 2027, after graduating</dd></div>
+    <div><dt>Studying</dt><dd>Bachelor of Computer Science, University of Auckland, final year 2027</dd></div>
+    <div><dt>Main tools</dt><dd>SQL, Python, C# and .NET, Java, TypeScript, React, AWS</dd></div>
+    <div><dt>Proof</dt><dd>Five full projects with source code and more than 500 automated tests</dd></div>
+  </dl>
+</section>
 
-      <div class="skills-grid">
-        <div class="skill-card">
-          <span class="skill-card-label">LANGUAGES</span>
-          <ul class="skill-tags">
-            <li>Java</li>
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>HTML / CSS</li>
-            <li>SQL</li>
-          </ul>
-        </div>
+<section class="dive" id="work">
+  <div class="tank" aria-hidden="true"><canvas id="shoal"></canvas></div>
+  <div class="rays" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="start wrap">
+    <h2>Dive into the projects</h2>
+    <p>These are my projects.</p>
+    <ul class="index"><li><a href="#price" style="--c:#ffd257">Price Advisor</a></li><li><a href="#retention" style="--c:#ff7d8e">Customer Retention Flows</a></li><li><a href="#christmas" style="--c:#7be3b0">Christmas Spending Study</a></li><li><a href="#visitor-insights" style="--c:#7fd4ff">Visitor Insights</a></li><li><a href="#knowledge" style="--c:#8ff0dc">AI Knowledge Assistant</a></li><li><a href="#booking" style="--c:#ffb27a">Appointment Booking</a></li><li><a href="#inventory" style="--c:#c9e88a">Inventory Management</a></li><li><a href="#blog" style="--c:#9ab8ff">Blog Platform API</a></li></ul>
+  </div>
 
-        <div class="skill-card">
-          <span class="skill-card-label">JAVA &amp; OOP</span>
-          <ul class="skill-tags">
-            <li>Inheritance &amp; Polymorphism</li>
-            <li>Collections / ArrayList</li>
-            <li>Exception Handling</li>
-            <li>Stream API</li>
-            <li>Enums &amp; Interfaces</li>
-          </ul>
-        </div>
-
-        <div class="skill-card">
-          <span class="skill-card-label">DATA STRUCTURES</span>
-          <ul class="skill-tags">
-            <li>Linked Lists</li>
-            <li>Trees &amp; BSTs</li>
-            <li>Hash Tables</li>
-            <li>Heaps / Priority Queues</li>
-            <li>Sorting &amp; Recursion</li>
-          </ul>
-        </div>
-
-        <div class="skill-card">
-          <span class="skill-card-label">TOOLS &amp; PRACTICES</span>
-          <ul class="skill-tags">
-            <li>Git &amp; GitHub</li>
-            <li>REST API design</li>
-            <li>Agile / Scrum basics</li>
-            <li>Debugging &amp; testing</li>
-          </ul>
-        </div>
+  <article class="project" id="price" data-shape="dollar" data-tint="#ffd257">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Price Advisor</h3>
+      <p class="big">Studies pricing data product by product and recommends what to charge.</p>
+      <p class="kind">Work project, in progress</p>
+      <p class="stack">Data analysis, pricing, internal web app</p>
+      
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="screen">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Price suggestions</span></div>
+        <table>
+          <thead><tr><th scope="col">Product</th><th scope="col">Now</th><th scope="col">Suggested</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cordless drill</th><td>$189</td><td><b class="down">$179</b></td><td>Above most other shops</td></tr>
+            <tr><th scope="row">Air fryer, 8 L</th><td>$149</td><td><b class="up">$159</b></td><td>Room to move up</td></tr>
+            <tr><th scope="row">Gaming chair</th><td>$329</td><td><b>$329</b></td><td>Already in the right place</td></tr>
+            <tr><th scope="row">Robot vacuum</th><td>$599</td><td><b class="flag">Check</b></td><td>Cost has gone up</td></tr>
+          </tbody>
+        </table>
+        <figcaption>An illustration, not the real screen. The products, prices and reasons are made up.</figcaption>
+      </figure>
+      <figure class="price" id="price-toy">
+        <h4>Where should this price sit?</h4>
+        <div class="line" aria-hidden="true"><span class="market"></span><b class="floor"><em>Lowest we can go</em></b><b class="pick"><em>$419</em></b></div>
+        <label for="cost">What it costs us: <output id="costOut" for="cost">$340</output></label>
+        <input type="range" id="cost" min="280" max="450" step="1" value="340">
+        <p class="result" role="status" id="advice"><b>Suggest $419</b> <span>Just under the middle of the market, 23% above cost.</span></p>
+        <figcaption>A simplified picture with made-up numbers. White dots are other shops’ prices for the same item.</figcaption>
+      </figure>
       </div>
-      <p class="skills-note">— currently deepening: cloud platforms (AWS/Azure), SQL databases, and Linux/Bash —</p>
+      <div class="side"><ul class="points">
+        <li><strong>Built for a real shop.</strong> It’s for the layby retailer I work for, so names and figures stay private.</li>
+        <li><strong>My first project in the job.</strong> Started in November 2026 and still in progress.</li>
+      </ul></div>
     </div>
-  </section>
+  </article>
 
-  <!-- ============ PROJECTS ============ -->
-  <section class="section" id="projects">
-    <div class="section-inner">
-      <p class="eyebrow">03 · Projects</p>
-      <h2 class="section-title">Selected work</h2>
-
-      <div class="project-list">
-
-        <article class="project-card">
-          <div class="project-card-head">
-            <h3>Class Bell — Course Reminder Web App</h3>
-            <span class="project-tag">Java</span>
+  <article class="project" id="retention" data-shape="loop" data-tint="#ff7d8e">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Customer Retention Flows</h3>
+      <p class="big">When a customer misses a payment or wants to cancel, the right message goes out and gives them a way to carry on.</p>
+      <p class="kind">Work project, live since December 2026</p>
+      <p class="stack">Automated email, AI agent, customer data, reporting</p>
+      
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="phone">
+        <div class="handset">
+          <p class="from">Customer care</p>
+          <p class="bubble">Hi Sam, this week’s payment didn’t go through. It happens, and your order is safe.</p>
+          <p class="bubble">What would help most?</p>
+          <p class="pick-row"><span>Pay a bit later</span><span>Swap the product</span><span>Talk to a person</span></p>
+          <p class="bubble mine">Pay a bit later</p>
+          <p class="bubble">Done. Your new date is Friday.</p>
+        </div>
+        <figcaption>An illustration of the idea. Sam and the messages are made up.</figcaption>
+      </figure>
+      <figure class="keep" id="keep-toy">
+        <div class="steps">
+          <p class="step">A payment is missed</p>
+          <p class="step msg">“No stress. Here are three ways to carry on.”</p>
+          <div class="step choices" role="group" aria-label="Pick what the customer does">
+            <button type="button" data-out="They pick a later date and the plan carries on.">Pay a bit later</button>
+            <button type="button" data-out="They carry on with a product that suits them better.">Swap the product</button>
+            <button type="button" data-out="The conversation goes to the customer service team, with the history attached.">Talk to a person</button>
           </div>
-          <p class="project-desc">
-            A self-built web app for tracking a weekly class schedule, showing a live countdown to the next
-            class, and generating time-aware suggestions (e.g. flagging tight gaps between classes or long
-            free blocks). Backend is pure Java using <code>com.sun.net.httpserver</code> — no frameworks —
-            with a hand-written REST API and file-based persistence. Frontend is vanilla HTML/CSS/JS
-            rendering a weekly timetable grid with a live "current time" indicator.
-          </p>
-          <ul class="project-stack">
-            <li>Java</li><li>REST API design</li><li>HTTP server internals</li><li>Vanilla JS</li>
-          </ul>
-          <div class="project-links">
-            <a href="#" class="project-link" data-placeholder="github-repo-1">Source code ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-card-head">
-            <h3>Tic-Tac-Toe — Unbeatable AI (Minimax)</h3>
-            <span class="project-tag">Python</span>
-          </div>
-          <p class="project-desc">
-            A console Tic-Tac-Toe game where the computer opponent uses the minimax algorithm to search the
-            full game tree and always play optimally, so it can never lose. Built with clean separation between
-            board rules, the recursive AI logic, and I/O handling.
-          </p>
-          <ul class="project-stack">
-            <li>Python</li><li>Minimax / Game Trees</li><li>Recursion</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Hankkk111/tic-tac-toe-ai" class="project-link" target="_blank" rel="noopener">Source code ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-card-head">
-            <h3>Snake</h3>
-            <span class="project-tag">Java</span>
-          </div>
-          <p class="project-desc">
-            A classic Snake game built with plain Java and Swing — no external libraries or game engine.
-            Implements the game loop with a Swing Timer, keyboard input handling, and collision detection
-            for walls, food, and the snake's own body.
-          </p>
-          <ul class="project-stack">
-            <li>Java</li><li>Swing / GUI</li><li>OOP design</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Hankkk111/snake-java" class="project-link" target="_blank" rel="noopener">Source code ↗</a>
-          </div>
-        </article>
-
+          <p class="step out" role="status">Pick one to see where it leads.</p>
+        </div>
+        <figcaption>A simplified example. The wording and the steps are illustrative.</figcaption>
+      </figure>
       </div>
-      <p class="projects-note">More projects on <a id="projectsGithub" href="#" target="_blank" rel="noopener">GitHub</a>.</p>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section section-contact" id="contact">
-    <div class="section-inner">
-      <p class="eyebrow">04 · Contact</p>
-      <h2 class="section-title">Let's talk.</h2>
-      <p class="section-body">
-        I'm actively applying for summer software internships. If you'd like to reach out about
-        an opportunity, or just want to talk about a project, send me a message.
-      </p>
-      <div class="contact-grid">
-        <a class="contact-item" href="mailto:wwomen361@gmail.com">
-          <span class="contact-label">EMAIL</span>
-          <span class="contact-value">wwomen361@gmail.com</span>
-        </a>
-        <a class="contact-item" id="linkedinLink" href="#" target="_blank" rel="noopener">
-          <span class="contact-label">LINKEDIN</span>
-          <span class="contact-value">Add your LinkedIn URL</span>
-        </a>
-        <a class="contact-item" id="githubLink2" href="#" target="_blank" rel="noopener">
-          <span class="contact-label">GITHUB</span>
-          <span class="contact-value">Add your GitHub URL</span>
-        </a>
+      <div class="side"><ul class="points">
+        <li><strong>Three moments covered.</strong> Missed payments, cancellation requests and product swaps.</li>
+        <li><strong>Judged by before and after.</strong> A daily report comparing results from both sides of the launch is in progress.</li>
+      </ul></div>
+      <div class="also">
+        <h4>Also at work</h4>
+        <ul>
+          <li><svg viewBox="0 0 240 130" aria-hidden="true"><path class="sea2" d="M0 104c30-8 50 6 80 0s50-8 80 0 50 6 80-2v28H0z"/><path d="M128 100h88l-14 20h-62z" fill="#ff7d8e"/><path d="M146 78h18v20h-18zM168 78h18v20h-18zM157 58h18v18h-18z" fill="#ffd257"/><path d="M194 72h10v26h-10z" fill="#eaf4f6"/><g><path d="M24 62h22v38H24z" fill="#58b9e2"/><path d="M24 44h22v18H24z" fill="#ffd257"/><path d="M24 34h22v10H24z" fill="#ff7d8e"/><path d="M58 72h22v28H58z" fill="#58b9e2"/><path d="M58 34h22v38H58z" fill="#ffd257"/><path d="M58 20h22v14H58z" fill="#ff7d8e"/><path d="M92 52h22v48H92z" fill="#58b9e2"/><path d="M92 44h22v8H92z" fill="#ffd257"/><path d="M92 38h22v6H92z" fill="#ff7d8e"/></g></svg><b>Landed-cost model</b><span>Compares the full cost of buying stock from different places, freight included, by category.</span></li>
+          <li><svg viewBox="0 0 240 130" aria-hidden="true"><g fill="#5f8ea3"><path d="M16 18h84v94H16z" opacity=".35"/><path d="M22 24h30v6H22zM58 26h38v4H58zM22 36h18v14H22zM44 38h50v4H44zM44 46h28v4H44zM22 56h72v4H22zM22 64h40v10H22zM66 66h28v4H66zM66 74h20v4H66zM22 82h16v4H22zM42 80h52v8H42zM22 94h72v4H22zM22 102h34v4H22z"/></g><path d="M108 65h16m-6-7 8 7-8 7" fill="none" stroke="#ffd257" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 12h90v106h-90z" fill="#eaf4f6"/><path d="M144 20h44v8h-44z" fill="#062436"/><path d="M200 19h18v10h-18z" fill="#2f9e74"/><path d="M144 38h22v20h-22zM170 38h22v20h-22zM196 38h22v20h-22z" fill="#a4dcee"/><path d="M144 68h74v5h-74zM144 80h74v5h-74zM144 92h74v5h-74z" fill="#b9ced6"/><path d="M144 104h30v8h-30z" fill="#c4162f"/></svg><b>Order page redesign</b><span>A clearer layout for a busy internal page, using the data it already had.</span></li>
+          <li><svg viewBox="0 0 240 130" aria-hidden="true"><path d="M34 30c6-6 14-6 18 0l9 13c3 5 2 10-2 14l-6 5c4 10 12 18 22 23l6-6c4-4 9-4 14-1l12 9c6 4 6 12 0 18-9 9-22 11-34 6C47 101 28 81 23 58c-3-11 3-20 11-28z" fill="#8ff0dc"/><g class="voice" fill="#ffd257"><rect x="128" y="54.0" width="7" height="22" rx="3.5" style="--k:0"/><rect x="141" y="41.0" width="7" height="48" rx="3.5" style="--k:1"/><rect x="154" y="26.0" width="7" height="78" rx="3.5" style="--k:2"/><rect x="167" y="45.0" width="7" height="40" rx="3.5" style="--k:3"/><rect x="180" y="19.0" width="7" height="92" rx="3.5" style="--k:4"/><rect x="193" y="36.0" width="7" height="58" rx="3.5" style="--k:5"/><rect x="206" y="50.0" width="7" height="30" rx="3.5" style="--k:6"/><rect x="219" y="40.0" width="7" height="50" rx="3.5" style="--k:7"/></g></svg><b>Voice agent script</b><span>The sales approach and call script for an AI agent that phones new leads.</span></li>
+          <li><svg viewBox="0 0 240 130" aria-hidden="true"><g transform="translate(14 10)"><path d="M0 0h58v32H0z" fill="#eaf4f6"/><path d="M0 0h58v7H0z" fill="#ff7d8e"/><path d="M6 13h30v4H6zM6 21h42v4H6z" fill="#b9ced6"/></g><g transform="translate(14 49)"><path d="M0 0h58v32H0z" fill="#eaf4f6"/><path d="M0 0h58v7H0z" fill="#58b9e2"/><path d="M6 13h30v4H6zM6 21h42v4H6z" fill="#b9ced6"/></g><g transform="translate(14 88)"><path d="M0 0h58v32H0z" fill="#eaf4f6"/><path d="M0 0h58v7H0z" fill="#ffd257"/><path d="M6 13h30v4H6zM6 21h42v4H6z" fill="#b9ced6"/></g><g class="flow-in" fill="none" stroke="#8ff0dc" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11"><path d="M78 26c40 0 30 39 66 39"/><path d="M78 65h66"/><path d="M78 104c40 0 30-39 66-39"/></g><path d="M150 24h76v82h-76z" fill="#eaf4f6"/><path d="M150 24h76v14h-76z" fill="#0d5c7d"/><path d="M150 54h76M150 71h76M150 88h76M176 38v68M201 38v68" stroke="#a4c2cd" stroke-width="2"/></svg><b>Daily data collector</b><span>An agent that gathers data from websites every day. In progress.</span></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </article>
+
+  <div class="pass" data-beast="ray"><svg class="beast ray" viewBox="0 0 400 400" aria-hidden="true"><g class="flap"><path class="skin" d="M200 40C236 48 262 84 300 118c36 30 76 42 96 50-36 28-96 64-148 82-22 8-36 12-48 16-12-4-26-8-48-16C100 232 40 196 4 168c20-8 60-20 96-50 38-34 64-70 100-78z"/><path class="shade" d="M200 66c20 40 26 120 0 186-26-66-20-146 0-186z"/><g class="dots"><circle cx="150" cy="140" r="6"/><circle cx="126" cy="172" r="5"/><circle cx="168" cy="196" r="5"/><circle cx="250" cy="140" r="6"/><circle cx="274" cy="172" r="5"/><circle cx="232" cy="196" r="5"/><circle cx="96" cy="164" r="4"/><circle cx="304" cy="164" r="4"/></g><circle class="eye" cx="180" cy="84" r="5"/><circle class="eye" cx="220" cy="84" r="5"/></g><path class="whip" d="M200 262c6 40-10 70 4 130"/></svg></div>
+
+  <article class="project" id="christmas" data-shape="gift" data-tint="#7be3b0">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Christmas Spending Study</h3>
+      <p class="big">Is Christmas shopping moving into November? For furniture, hardware and appliances, yes. I measured it with 24 years of official card data.</p>
+      <p class="kind">Analysis of public data</p>
+      <p class="stack">SQL, DuckDB, Stats NZ</p>
+      <p class="links"><a href="analysis/november-share.sql">Read the SQL</a> <a href="analysis/card-spending-nov-dec.csv">Get the data</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="finds study">
+        <h4>November’s share for furniture, hardware and appliances has been above its old range every year since 2017</h4>
+        <p>November’s share of card spending in November and December together. “Durables” is the Stats NZ group for furniture, hardware, appliances, pharmacy and cosmetics.</p>
+        <div class="plot" id="plot"><svg tabindex="0" role="img" aria-label="Line chart, 2002 to 2025. November’s share for durables stayed between 40.5% and 41.8% until 2016, then rose to 45.5% in 2025. Food and liquor stayed near 46%. Clothing and footwear rose from 39.0% in 2016 to 44.2% in 2025."></svg><div class="tip" hidden></div></div>
+        <details>
+          <summary>See every number</summary>
+          <div class="scroll" tabindex="0" role="region" aria-label="Card spending by year"><table id="study-table">
+            <thead><tr><th scope="col">Year</th><th scope="col">Durables, Nov ($m)</th><th scope="col">Durables, Dec ($m)</th><th scope="col">Durables, Nov share</th><th scope="col">Clothing and footwear, Nov share</th><th scope="col">Food and liquor, Nov share</th></tr></thead>
+            <tbody><tr><th scope="row">2002</th><td>713.8</td><td>1,037.2</td><td>40.8%</td><td>41.4%</td><td>46.1%</td></tr><tr><th scope="row">2003</th><td>786.3</td><td>1,141.5</td><td>40.8%</td><td>41.3%</td><td>45.9%</td></tr><tr><th scope="row">2004</th><td>823.5</td><td>1,175.3</td><td>41.2%</td><td>42.7%</td><td>45.6%</td></tr><tr><th scope="row">2005</th><td>881.4</td><td>1,251.6</td><td>41.3%</td><td>41.3%</td><td>45.9%</td></tr><tr><th scope="row">2006</th><td>942.7</td><td>1,372.5</td><td>40.7%</td><td>40.7%</td><td>46.0%</td></tr><tr><th scope="row">2007</th><td>1,017.8</td><td>1,435.7</td><td>41.5%</td><td>41.5%</td><td>46.0%</td></tr><tr><th scope="row">2008</th><td>988.6</td><td>1,450.3</td><td>40.5%</td><td>40.7%</td><td>46.2%</td></tr><tr><th scope="row">2009</th><td>998.1</td><td>1,444.2</td><td>40.9%</td><td>40.3%</td><td>45.5%</td></tr><tr><th scope="row">2010</th><td>1,010.3</td><td>1,473.2</td><td>40.7%</td><td>41.0%</td><td>45.6%</td></tr><tr><th scope="row">2011</th><td>1,046.7</td><td>1,531.3</td><td>40.6%</td><td>40.5%</td><td>45.5%</td></tr><tr><th scope="row">2012</th><td>1,108.6</td><td>1,586.5</td><td>41.1%</td><td>41.4%</td><td>45.9%</td></tr><tr><th scope="row">2013</th><td>1,177.4</td><td>1,640.7</td><td>41.8%</td><td>41.6%</td><td>46.3%</td></tr><tr><th scope="row">2014</th><td>1,211.5</td><td>1,716.3</td><td>41.4%</td><td>40.1%</td><td>46.0%</td></tr><tr><th scope="row">2015</th><td>1,272.5</td><td>1,809.7</td><td>41.3%</td><td>39.9%</td><td>45.7%</td></tr><tr><th scope="row">2016</th><td>1,315.3</td><td>1,861.7</td><td>41.4%</td><td>39.0%</td><td>45.7%</td></tr><tr><th scope="row">2017</th><td>1,482.5</td><td>2,022.3</td><td>42.3%</td><td>40.9%</td><td>46.0%</td></tr><tr><th scope="row">2018</th><td>1,582.3</td><td>2,061.6</td><td>43.4%</td><td>42.0%</td><td>46.2%</td></tr><tr><th scope="row">2019</th><td>1,728.2</td><td>2,210.7</td><td>43.9%</td><td>43.3%</td><td>46.5%</td></tr><tr><th scope="row">2020</th><td>1,925.2</td><td>2,364.7</td><td>44.9%</td><td>42.7%</td><td>46.0%</td></tr><tr><th scope="row">2021</th><td>2,092.0</td><td>2,513.0</td><td>45.4%</td><td>41.4%</td><td>46.1%</td></tr><tr><th scope="row">2022</th><td>2,005.9</td><td>2,445.8</td><td>45.1%</td><td>42.7%</td><td>45.4%</td></tr><tr><th scope="row">2023</th><td>2,004.3</td><td>2,370.2</td><td>45.8%</td><td>43.3%</td><td>46.1%</td></tr><tr><th scope="row">2024</th><td>1,938.4</td><td>2,448.3</td><td>44.2%</td><td>43.3%</td><td>46.0%</td></tr><tr><th scope="row">2025</th><td>1,954.0</td><td>2,342.7</td><td>45.5%</td><td>44.2%</td><td>46.5%</td></tr></tbody>
+          </table></div>
+        </details>
+        <details>
+          <summary>See the SQL behind the chart</summary>
+          <pre>WITH seasons AS (
+  SELECT industry, year,
+         sum(value_nzd_m) FILTER (WHERE month = 11) AS nov,
+         sum(value_nzd_m) FILTER (WHERE month = 12) AS dec
+  FROM   card_spending
+  GROUP  BY ALL
+)
+SELECT industry, year, 100 * nov / (nov + dec) AS nov_share
+FROM   seasons
+WHERE  dec IS NOT NULL
+ORDER  BY industry, year;</pre>
+        </details>
+        <figcaption>Source: <a href="https://www.stats.govt.nz/information-releases/electronic-card-transactions-november-2026/">Stats NZ electronic card transactions</a>, actual values, updated 14 December 2026, CC BY 4.0. Values aren’t adjusted for prices, and coverage can shift when shops change payment provider.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>Judge the season on both months.</strong> December 2025 was down 4.3% on 2024 for durables. November and December together were down 2.1%.</li>
+        <li><strong>About $190 million moved.</strong> That’s how much more landed in November 2025 than the 2002 to 2016 split would have put there, so stock and staff need to be ready sooner.</li>
+        <li><strong>Food is the control.</strong> Its share went from 45.9% to 46.2%, so this isn’t just the calendar. The timing fits Black Friday, though this data can’t prove the cause.</li>
+        <li><strong>A forecast to check.</strong> I expect $2.21 to $2.36 billion on durables in December 2026. Stats NZ reports it on 26 January 2027.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <article class="project" id="visitor-insights" data-shape="umbrella" data-tint="#7fd4ff">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Visitor Insights</h3>
+      <p class="big">Does rain move people indoors, and how much is a public holiday worth? A daily pipeline joins ticket sales, weather and NZ holidays, and a dashboard answers.</p>
+      
+      <p class="stack">Python, DuckDB, MotherDuck, SQL, Next.js, TypeScript, Tailwind CSS</p>
+      <p class="links"><a href="https://visitor-insights.vercel.app">Open the live dashboard</a> <a href="https://github.com/Hankkk111/visitor-insights">Read the code</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure>
+        <a href="https://visitor-insights.vercel.app"><img src="assets/visitor-insights.jpg" width="1155" height="730" alt="Visitor Insights dashboard: 1.77 million visitors, $61.2M ticket revenue, and a line chart of weekly visitors at four venues"></a>
+        <figcaption>The live dashboard, refreshed every morning.</figcaption>
+      </figure>
+      <figure class="finds" data-reveal>
+        <div class="cols">
+          <div>
+            <h4>Rain halves outdoor visits and lifts indoor ones</h4>
+            <p>Average visitors on wet days against dry days</p>
+            <ul class="bars">
+              <li><span>Aquarium, Auckland<small>indoor</small></span><b class="pos" style="--l:62.0%;--w:23.3%"><i></i><em>+28%</em></b></li>
+              <li><span>Science museum, Wellington<small>indoor</small></span><b class="pos" style="--l:62.0%;--w:15.8%"><i></i><em>+19%</em></b></li>
+              <li><span>Botanic gardens, Christchurch<small>outdoor</small></span><b class="neg" style="--l:19.5%;--w:42.5%"><i></i><em>−51%</em></b></li>
+              <li><span>Adventure park, Queenstown<small>outdoor</small></span><b class="neg" style="--l:19.5%;--w:42.5%"><i></i><em>−51%</em></b></li>
+            </ul>
+          </div>
+          <div>
+            <h4>A public holiday brings at least 63% more people</h4>
+            <p>Against ordinary weekdays, so weekends don’t inflate it</p>
+            <ul class="bars">
+              <li><span>Botanic gardens, Christchurch<small>outdoor</small></span><b class="pos" style="--l:0.0%;--w:78.0%"><i></i><em>+78%</em></b></li>
+              <li><span>Science museum, Wellington<small>indoor</small></span><b class="pos" style="--l:0.0%;--w:71.0%"><i></i><em>+71%</em></b></li>
+              <li><span>Adventure park, Queenstown<small>outdoor</small></span><b class="pos" style="--l:0.0%;--w:64.0%"><i></i><em>+64%</em></b></li>
+              <li><span>Aquarium, Auckland<small>indoor</small></span><b class="pos" style="--l:0.0%;--w:63.0%"><i></i><em>+63%</em></b></li>
+            </ul>
+          </div>
+        </div>
+        <details>
+          <summary>See the SQL behind the rain chart</summary>
+          <pre>SELECT v.venue_name, v.setting,
+       avg(visitors) FILTER (WHERE weather_band = 'dry') AS dry_avg,
+       avg(visitors) FILTER (WHERE weather_band = 'wet') AS wet_avg,
+       count(*)      FILTER (WHERE weather_band = 'wet') AS wet_days
+FROM   marts.fct_daily_venue f
+JOIN   marts.dim_venue v USING (venue_id)
+GROUP  BY ALL;</pre>
+        </details>
+        <figcaption>Year to 17 December 2026. Weather and holidays are real, from public APIs. The venues are fictional and their ticket sales simulated, so this shows the method and isn’t market data.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>A bad run changes nothing.</strong> Load, transform and nine data checks share one transaction, so a failed check rolls everything back.</li>
+        <li><strong>Re-running is safe.</strong> Each run replaces its own date window, so backfills never count a sale twice.</li>
+        <li><strong>Plain-English questions become guarded SQL.</strong> An agent writes one read-only query at a time; anything else is rejected before it reaches the warehouse.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <article class="project" id="knowledge" data-shape="question" data-tint="#8ff0dc">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>AI Knowledge Assistant</h3>
+      <p class="big">Ask a question about a set of documents and get an answer that cites the passages it came from.</p>
+      
+      <p class="stack">TypeScript, Node.js, Express, PostgreSQL with pgvector, AWS Bedrock, Lambda, React, Terraform, Ansible</p>
+      <p class="links"><a class="try" href="demos/assistant/index.html" data-demo>Ask it something</a> <a href="https://github.com/Hankkk111/ai-knowledge-assistant">Read the code</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="flow" data-reveal>
+        <svg class="field" id="field" viewBox="0 0 800 300" role="img" aria-label="A field of dots standing for passages. A moving question links to the five closest."></svg>
+        <p class="hint">Move across the field. Each dot is a passage, and the five closest to your question light up.</p>
+        <ol>
+          <li><b>Question</b><span>typed into a React chat page</span></li>
+          <li><b>Embed</b><span>Titan turns it into a vector</span></li>
+          <li><b>Search</b><span>pgvector finds the 5 nearest passages</span></li>
+          <li><b>Answer</b><span>a Bedrock model writes from those passages only</span></li>
+          <li><b>Cite</b><span>sources come back with the reply</span></li>
+        </ol>
+      </figure>
+      <figure>
+        <a class="peek" href="demos/assistant/index.html" data-demo><img src="assets/knowledge-assistant.jpg" width="1300" height="806" loading="lazy" alt="Chat screen: a question about rotating API keys, a three-step answer, and two quoted source passages underneath"><b>Ask it something</b></a>
+        <figcaption>The React front end, shown with a sample question and answer.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>Every AWS resource is in Terraform.</strong> Lambda, API Gateway, S3, IAM and EC2 are all defined as code, and Ansible sets up the EC2 host.</li>
+        <li><strong>Slow answers fail clearly.</strong> Embedding, search and answer share a 28-second budget, so users get a clear message before the platform cuts them off.</li>
+        <li><strong>More than 380 tests.</strong> They run on every push, and scheduled checks call the deployed service.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <div class="pass" data-beast="orca"><svg class="beast orca" viewBox="0 0 640 260" aria-hidden="true"><g class="tail"><path class="k" d="M150 122C120 134 104 138 92 141 66 126 40 104 8 100c14 22 32 38 54 46-22 8-38 26-48 48 32-6 58-24 80-42 20 0 40 4 60 8z"/></g><path class="k" d="M352 78C344 44 330 16 304 2c-1 28-10 54-32 84z"/><path class="k" d="M614 138c-8-26-48-46-102-54-42-7-92-12-136-12-76 0-150 20-208 46-28 12-50 18-74 22v12c60 6 98 16 136 24 82 14 140 20 210 16 62-4 120-12 154-28 14-8 22-16 20-26z"/><path class="w" d="M608 148c-18 16-58 28-108 36-70 10-120 10-170 4 50-12 90-16 122-28 48-10 108-4 156-12z"/><path class="w" d="M300 186c-38-6-70-14-104-22 28-10 54-20 72-34 8 20 18 38 32 56z"/><ellipse class="w" cx="536" cy="112" rx="27" ry="10" transform="rotate(9 536 112)"/><path class="g" d="M306 82c-30 6-58 14-76 26 32 4 66-2 92-18z"/><circle cx="570" cy="126" r="3.4" fill="#dff3fa"/><g class="fin"><path class="k" d="M474 172c-8 34-34 62-72 72-2-26 8-50 26-66z"/></g><path class="rim" d="M612 132c-14-22-52-41-100-48-42-7-92-12-136-12-76 0-150 20-208 46"/></svg></div>
+
+  <article class="project" id="booking" data-shape="calendar" data-tint="#ffb27a">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Appointment Booking</h3>
+      <p class="big">Customers book time with different providers, and nobody gets double-booked. Drag the slider below to try the rule.</p>
+      
+      <p class="stack">C#, ASP.NET Core 8, Entity Framework Core, SQL Server, React, Jenkins, Docker</p>
+      <p class="links"><a class="try" href="demos/booking/index.html" data-demo>Try the app</a> <a href="https://github.com/Hankkk111/appointment-booking">Read the code</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="slots" id="slots">
+        <div class="track" aria-hidden="true">
+          <span class="busy" style="left:25%;width:25%">Booked</span>
+          <span class="void" style="left:68.75%;width:25%">Cancelled</span>
+          <span class="want" id="want">You</span>
+          <div class="ticks"><i>9 am</i><i>10</i><i>11</i><i>12</i><i>1 pm</i></div>
+        </div>
+        <label for="start">Start of your 45-minute appointment: <output id="startOut" for="start">10:30 am</output></label>
+        <input type="range" id="start" min="540" max="735" step="5" value="630">
+        <p class="result" id="result" role="status"><b>409 Conflict</b> <span>The provider is already booked for part of that time.</span></p>
+        <pre id="rule" aria-hidden="true">10:00 &lt; 11:15  true   existing.Start &lt; end
+11:00 &gt; 10:30  true   existing.End &gt; start</pre>
+      </figure>
+      <figure>
+        <a class="peek" href="demos/booking/index.html" data-demo><img src="assets/appointment-booking.jpg" width="1500" height="1033" loading="lazy" alt="Booking page with a form for service, provider and time, above a list of appointments marked confirmed, pending, completed and cancelled"><b>Try the app</b></a>
+        <figcaption>The React front end, shown with sample data.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>Back-to-back is allowed.</strong> An 11:00 start after an 11:00 finish passes, because both comparisons are strict.</li>
+        <li><strong>Cancelled slots open up again.</strong> The query skips them, so the time can be re-booked straight away.</li>
+        <li><strong>Jenkins builds it in containers.</strong> The .NET and Node stages each run in their own throwaway image.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <article class="project" id="inventory" data-shape="boxes" data-tint="#c9e88a">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Inventory Management</h3>
+      <p class="big">Stock for a small warehouse: sign in, search by name, SKU or category, and spot what’s running low.</p>
+      
+      <p class="stack">Java 17, Spring Boot, Spring Security, PostgreSQL, React, GitHub Actions</p>
+      <p class="links"><a class="try" href="demos/inventory/index.html" data-demo>Try the app</a> <a href="https://github.com/Hankkk111/inventory-management">Read the code</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure>
+        <a class="peek" href="demos/inventory/index.html" data-demo><img src="assets/inventory-management.jpg" width="1500" height="917" loading="lazy" alt="Product inventory table with search, stock levels highlighted when low or empty, and page numbers"><b>Try the app</b></a>
+        <figcaption>The React front end, shown with sample data.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>The server does the paging.</strong> Search, sort and page size are handled in the query, so the browser only loads what it shows.</li>
+        <li><strong>A test caught a real bug.</strong> Expired tokens came back as a server error; they now return a clean 401.</li>
+        <li><strong>40 tests on every push.</strong> JUnit and Mockito on the back end, Vitest on the front.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <div class="pass" data-beast="jelly"><svg class="beast jelly a" style="--x:18%;--s:1;--d:0s" viewBox="0 0 200 330" aria-hidden="true"><g class="pulse"><path class="arms" d="M58 104c-14 50 12 80-4 130M80 108c-8 60 14 100 0 170M100 110c6 60-10 110 4 190M122 108c10 56-12 100 2 160M144 104c12 46-10 84 6 130"/><path class="frill" d="M74 100c4 40-8 60 6 92 6-30 14-44 12-90zM108 100c0 44 6 66 18 96 4-34 2-60-2-96z"/><path class="bell" d="M20 100C20 44 56 12 100 12s80 32 80 88c-10 12-22 2-30 10-10 10-20 0-30 6-10 6-30 6-40 0-10-6-20 4-30-6-8-8-20 2-30-10z"/><path class="shine" d="M46 78c4-26 22-44 46-50"/></g></svg><svg class="beast jelly b" style="--x:52%;--s:1.5;--d:-1.2s" viewBox="0 0 200 330" aria-hidden="true"><g class="pulse"><path class="arms" d="M58 104c-14 50 12 80-4 130M80 108c-8 60 14 100 0 170M100 110c6 60-10 110 4 190M122 108c10 56-12 100 2 160M144 104c12 46-10 84 6 130"/><path class="frill" d="M74 100c4 40-8 60 6 92 6-30 14-44 12-90zM108 100c0 44 6 66 18 96 4-34 2-60-2-96z"/><path class="bell" d="M20 100C20 44 56 12 100 12s80 32 80 88c-10 12-22 2-30 10-10 10-20 0-30 6-10 6-30 6-40 0-10-6-20 4-30-6-8-8-20 2-30-10z"/><path class="shine" d="M46 78c4-26 22-44 46-50"/></g></svg><svg class="beast jelly a" style="--x:80%;--s:0.75;--d:-0.6s" viewBox="0 0 200 330" aria-hidden="true"><g class="pulse"><path class="arms" d="M58 104c-14 50 12 80-4 130M80 108c-8 60 14 100 0 170M100 110c6 60-10 110 4 190M122 108c10 56-12 100 2 160M144 104c12 46-10 84 6 130"/><path class="frill" d="M74 100c4 40-8 60 6 92 6-30 14-44 12-90zM108 100c0 44 6 66 18 96 4-34 2-60-2-96z"/><path class="bell" d="M20 100C20 44 56 12 100 12s80 32 80 88c-10 12-22 2-30 10-10 10-20 0-30 6-10 6-30 6-40 0-10-6-20 4-30-6-8-8-20 2-30-10z"/><path class="shine" d="M46 78c4-26 22-44 46-50"/></g></svg><svg class="beast jelly b" style="--x:36%;--s:0.5;--d:-2s" viewBox="0 0 200 330" aria-hidden="true"><g class="pulse"><path class="arms" d="M58 104c-14 50 12 80-4 130M80 108c-8 60 14 100 0 170M100 110c6 60-10 110 4 190M122 108c10 56-12 100 2 160M144 104c12 46-10 84 6 130"/><path class="frill" d="M74 100c4 40-8 60 6 92 6-30 14-44 12-90zM108 100c0 44 6 66 18 96 4-34 2-60-2-96z"/><path class="bell" d="M20 100C20 44 56 12 100 12s80 32 80 88c-10 12-22 2-30 10-10 10-20 0-30 6-10 6-30 6-40 0-10-6-20 4-30-6-8-8-20 2-30-10z"/><path class="shine" d="M46 78c4-26 22-44 46-50"/></g></svg><svg class="beast jelly a" style="--x:66%;--s:0.55;--d:-1.7s" viewBox="0 0 200 330" aria-hidden="true"><g class="pulse"><path class="arms" d="M58 104c-14 50 12 80-4 130M80 108c-8 60 14 100 0 170M100 110c6 60-10 110 4 190M122 108c10 56-12 100 2 160M144 104c12 46-10 84 6 130"/><path class="frill" d="M74 100c4 40-8 60 6 92 6-30 14-44 12-90zM108 100c0 44 6 66 18 96 4-34 2-60-2-96z"/><path class="bell" d="M20 100C20 44 56 12 100 12s80 32 80 88c-10 12-22 2-30 10-10 10-20 0-30 6-10 6-30 6-40 0-10-6-20 4-30-6-8-8-20 2-30-10z"/><path class="shine" d="M46 78c4-26 22-44 46-50"/></g></svg></div>
+
+  <article class="project" id="blog" data-shape="bubbles" data-tint="#9ab8ff">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Blog Platform API</h3>
+      <p class="big">A post and its whole comment thread are read together, so they’re stored together. Built to work with a document database after two relational projects.</p>
+      
+      <p class="stack">Node.js, Express, MongoDB, Mongoose, Jest, Swagger</p>
+      <p class="links"><a class="try" href="demos/blog/index.html" data-demo>Try the API</a> <a href="https://github.com/Hankkk111/blog-platform">Read the code</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="code"><pre>{
+  title: "Choosing a database",
+  tags: ["mongodb", "design"],
+  comments: [
+    {
+      authorUsername: "mia",
+      body: "Why embed?",
+      replies: [
+        {
+          authorUsername: "hank",
+          body: "One read, no joins."
+        }
+      ]
+    }
+  ]
+}</pre>
+        <figcaption>One document, one read. An example in the shape of the real schema.</figcaption>
+      </figure>
+      <figure>
+        <a class="peek" href="demos/blog/index.html" data-demo><img src="assets/blog-api.jpg" width="1400" height="850" loading="lazy" alt="Interactive documentation page listing the blog API's endpoints for posts and comments"><b>Try the API</b></a>
+        <figcaption>The API’s own documentation page, where every endpoint can be tried.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>Nesting stops at two levels.</strong> Comments have replies and replies don’t, which keeps document size predictable.</li>
+        <li><strong>Trending posts use an aggregation pipeline</strong> that ranks by comments plus replies.</li>
+        <li><strong>Tests run against real MongoDB</strong> in memory, so the queries themselves are exercised.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <div class="small wrap">
+    <h3>Smaller things</h3>
+    <ul>
+      <li>
+        <img src="assets/class-bell.jpg" width="1000" height="644" loading="lazy" alt="Class timetable for the week with a countdown to the next class and suggestions for the gaps">
+        <b><a href="https://github.com/Hankkk111/class-bell">Class Bell</a></b>
+        <span>A class timetable with a live countdown, on the JDK’s own HTTP server and no frameworks. Shown with sample classes.</span>
+      </li>
+      <li>
+        <div class="reel"><video id="snake" src="assets/snake.mp4" poster="assets/snake.jpg" width="480" height="480" muted loop playsinline preload="none" aria-label="A game of Snake being played"></video><button type="button" id="snake-toggle">Play</button></div>
+        <b><a href="https://github.com/Hankkk111/snake-java">Snake</a></b>
+        <span>The classic game in plain Java and Swing. This is the real program, with a script at the controls.</span>
+      </li>
+      <li>
+        <div class="ttt" id="ttt"><div class="cells" role="group" aria-label="Tic-tac-toe board"></div><p role="status">You’re X. Try to beat it.</p><button type="button" id="ttt-again">New game</button></div>
+        <b><a href="https://github.com/Hankkk111/tic-tac-toe-ai">Tic-tac-toe</a></b>
+        <span>A Python opponent that searches every move, so it can’t be beaten. The board above runs the same search in your browser.</span>
+      </li>
+    </ul>
+  </div>
+  <svg class="bed" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="kelp" style="--d:0s" d="M120 200C94 149 144 106 116 30c-4 40 30 70 12 85s6 51 4 85z"/><path class="kelp" style="--d:-1.5s" d="M160 200C134 164 184 134 156 80c-4 40 30 70 12 60s6 36 4 60z"/><path class="kelp" style="--d:-3s" d="M206 200C180 155 230 118 202 50c-4 40 30 70 12 75s6 45 4 75z"/><path class="kelp" style="--d:-2s" d="M1330 200C1304 146 1354 101 1326 20c-4 40 30 70 12 90s6 54 4 90z"/><path class="kelp" style="--d:-0.6s" d="M1384 200C1358 161 1408 128 1380 70c-4 40 30 70 12 65s6 39 4 65z"/><path class="kelp" style="--d:-3.4s" d="M1430 200C1404 152 1454 112 1426 40c-4 40 30 70 12 80s6 48 4 80z"/><path class="kelp" style="--d:-1s" d="M1476 200C1450 167 1500 140 1472 90c-4 40 30 70 12 55s6 33 4 55z"/><path class="far" d="M0 170c200-40 380-30 560-6s360 26 560-8 320-20 480 10v100H0z"/><path class="near" d="M0 206c240-34 420-20 640 4s420 14 620-8 240-6 340 6v60H0z"/><path class="star" transform="translate(1130 206) rotate(12) scale(1.5)" d="M0-16C3-7 5-5 15-5 7 1 6 4 9 13 2 8-2 8-9 13-6 4-7 1-15-5-5-5-3-7 0-16z"/><path class="star" transform="translate(470 208) rotate(-20)" d="M0-16C3-7 5-5 15-5 7 1 6 4 9 13 2 8-2 8-9 13-6 4-7 1-15-5-5-5-3-7 0-16z"/></svg>
+</section>
+<nav class="rail" id="rail" aria-label="Projects"><p><b id="depth">0</b> m</p><a href="#price"><span>Price Advisor</span></a><a href="#retention"><span>Customer Retention Flows</span></a><a href="#christmas"><span>Christmas Spending Study</span></a><a href="#visitor-insights"><span>Visitor Insights</span></a><a href="#knowledge"><span>AI Knowledge Assistant</span></a><a href="#booking"><span>Appointment Booking</span></a><a href="#inventory"><span>Inventory Management</span></a><a href="#blog"><span>Blog Platform API</span></a></nav>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="route" id="route">
+      <li class="boat" aria-hidden="true"><svg viewBox="-40 -100 100 120" aria-hidden="true"><path class="sail" d="M2-8V-92L44-10z"/><path class="jib" d="M-3-12V-80L-30-12z"/><path class="hull" d="M-34-4h80l-10 13h-58z"/></svg></li>
+      <li>
+        <p class="when">Nov 2026 to now</p>
+        <div><h3>AI / Data Analyst</h3>
+        <p class="org">Layby retailer, Auckland</p>
+        <p>Building a system that analyses pricing data and recommends what to charge. Launched automated customer retention emails in December 2026; a daily report comparing results before and after is in progress. Also improving the internal tools the team uses every day.</p></div>
+      </li>
+      <li>
+        <p class="when">Dec 2025 to Jan 2026</p>
+        <div><h3>AI Algorithm Research Intern (Remote)</h3>
+        <p class="org">Institute of Computing Technology, Chinese Academy of Sciences</p>
+        <p>Developed agents that use retrieval and tool calling to draft customer service replies, built on AutoGen. Packaged the services with Docker and deployed them to AWS Lambda through GitHub Actions.</p></div>
+      </li>
+      <li>
+        <p class="when">Jun to Aug 2025</p>
+        <div><h3>Software Developer, Internal Business Systems</h3>
+        <p class="org">XINRONG Technology co., ltd.</p>
+        <p>Developed REST APIs in C# and .NET Core and designed the SQL Server databases behind them. Debugged production issues, wrote NUnit tests, and used Jenkins and GitHub Actions for builds.</p></div>
+      </li>
+      <li>
+        <p class="when">Dec 2024 to Feb 2025</p>
+        <div><h3>Part-time IT and Software Developer</h3>
+        <p class="org">Chengdu University of Technology &amp; Paotongshu Primary School</p>
+        <p>Kept the school’s computers and accounts running, and developed Java and Spring Boot APIs with JWT sign-in for its internal management system.</p></div>
+      </li>
+      <li>
+        <p class="when">Jul to Sep 2024</p>
+        <div><h3>Customer Service and Technical Support Intern</h3>
+        <p class="org">Shangxing Education Institute</p>
+        <p>Front-line support during computer-based exams: printers, network drops and frozen machines, with candidates waiting.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="tools wrap" id="tools">
+  <h2>What I’ve used, and where</h2>
+  <table>
+    <thead><tr><th scope="col">Tools</th><th scope="col">Where to see it</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Data analysis, SQL modelling, reporting</th><td>Visitor Insights, current job</td></tr>
+      <tr><th scope="row">C#, .NET, Entity Framework Core</th><td>Appointment Booking, XINRONG</td></tr>
+      <tr><th scope="row">Java, Spring Boot</th><td>Inventory Management, Class Bell, Paotongshu Primary School</td></tr>
+      <tr><th scope="row">TypeScript, JavaScript, Node.js</th><td>AI Knowledge Assistant, Visitor Insights, Blog Platform API</td></tr>
+      <tr><th scope="row">React, Next.js, Tailwind CSS</th><td>Visitor Insights, AI Knowledge Assistant, Inventory Management, Appointment Booking</td></tr>
+      <tr><th scope="row">Python, data pipelines, pytest</th><td>Visitor Insights pipeline, AI Knowledge Assistant deployment tests</td></tr>
+      <tr><th scope="row">SQL Server, PostgreSQL, MongoDB, DuckDB</th><td>Appointment Booking, Inventory Management, Blog Platform API, Visitor Insights</td></tr>
+      <tr><th scope="row">AWS, Terraform, Ansible, Docker</th><td>AI Knowledge Assistant, Chinese Academy of Sciences internship</td></tr>
+      <tr><th scope="row">GitHub Actions, Jenkins</th><td>All five main projects, XINRONG</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>Ab<span class="o">o</span>ut me</h2>
+    <p class="first">I’m Hank, a Computer Science student at the University of Auckland. My first tech job was fixing computers while people waited.</p>
+    <!-- Photo: add assets/photo.jpg (square, at least 800 px) and uncomment the next line.
+    <img class="photo" src="assets/photo.jpg" width="800" height="800" alt="Hank Wang"> -->
+    <!-- Video: add assets/intro.mp4 and assets/intro.jpg (its first frame), then uncomment the next line.
+    <video class="intro" src="assets/intro.mp4" poster="assets/intro.jpg" controls playsinline preload="none" aria-label="A 45-second introduction"></video> -->
+    <div class="more">
+      <p>It’s still how I judge software: does it work for the person in front of it, and does it say something useful when it doesn’t?</p>
+      <p>Each project here started from something I hadn’t done before, whether that was a document database, infrastructure as code or a data pipeline that has to survive messy input. I like getting that kind of thing all the way to tested and documented.</p>
+      <p>My coursework includes statistics and data science, and in my current job I use both halves: work out what the data says, then build the tool that acts on it.</p>
+    </div>
+    <h3 class="now">Learning now</h3>
+    <ul class="learning">
+      <li><b>C# and .NET</b>Going back over the fundamentals in depth</li>
+      <li><b>React, TypeScript and SQL</b>One structured lesson at a time</li>
+      <li><b>AWS certification</b>AI Practitioner first, then Solutions Architect Associate</li>
+    </ul>
+  </div>
+</section>
+
+<section class="match" id="match">
+  <canvas id="pitch" role="img" aria-label="A rugby player in red runs out of the tunnel, hurdles one tackle, dives ahead of another and scores a try under the posts."></canvas>
+</section>
+
+<section class="contact" id="contact">
+  <canvas id="ball" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>Hiring? <span>Pass me the ball.</span></h2>
+    <p class="sub">Or ask me anything about the code.</p>
+    <p class="mail"><a href="mailto:wanghaohankza@gmail.com">wanghaohankza@gmail.com</a> <button type="button" id="copy">Copy email</button></p>
+    <ul class="ways">
+      <li><a href="assets/Hank-Wang-resume.pdf">Resume</a>PDF, two pages</li>
+      <li><a href="https://www.linkedin.com/in/hank-wang-nz">LinkedIn</a>Work history and messages</li>
+      <li><a href="https://github.com/Hankkk111">GitHub</a>The code behind every project here</li>
+    </ul>
+  </div>
+</section>
 
 </main>
-
-<footer class="site-footer">
-  <p>Yubin Wang · Built with plain HTML / CSS / JS</p>
-</footer>
-
+<dialog class="demo" id="demo" aria-labelledby="demo-title">
+  <div class="top"><h2 id="demo-title"></h2><a href="#">Open as a full page</a><button type="button" autofocus>Close</button></div>
+  <iframe title=""></iframe>
+</dialog>
 <script src="script.js"></script>
+<script src="heroes.js"></script>
+<script src="dive.js"></script>
+<script src="portal.js"></script>
+<script src="extras.js"></script>
+<script src="try.js"></script>
+<script src="secrets.js"></script>
 </body>
 </html>

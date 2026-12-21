@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog Platform API, browser demo</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="swagger-ui.css">
+<link rel="stylesheet" href="note.css">
+<style>body { margin: 0; background: #fff; } .swagger-ui .info { margin: 24px 0; } .swagger-ui .topbar { display: none; }</style>
+</head>
+<body>
+<div class="demo-note"><p>The project’s own API documentation. A script answers each request with sample posts, so nothing leaves this page. You’re signed in as “visitor”: open an endpoint and press Execute.</p></div>
+<div id="docs"></div>
+<script src="api.js"></script>
+<script src="spec.js"></script>
+<script src="swagger-ui-bundle.js"></script>
+<script>
+{
+  const paths = window.demoSpec.paths;
+  for (const [path, item] of Object.entries(paths)) for (const p of item.parameters || []) {
+    if (p.name === 'id') p.example = window.demoIds.post;
+    if (p.name === 'commentId') p.example = window.demoIds.comment;
+  }
+  // Post, comment and account ids come from the sample data in api.js.
+  const ui = SwaggerUIBundle({
+    spec: window.demoSpec, dom_id: '#docs', tryItOutEnabled: true, docExpansion: 'list', defaultModelsExpandDepth: -1, validatorUrl: null,
+    onComplete: () => ui.preauthorizeApiKey('bearerAuth', 'demo-' + window.demoUser),
+  });
+}
+</script>
+</body>
+</html>
