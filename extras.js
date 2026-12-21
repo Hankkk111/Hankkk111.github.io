@@ -1,7 +1,7 @@
 // Visit counter. Empty means nothing is loaded or counted.
 // To switch it on, sign up at goatcounter.com and put your code here, for example 'hank-wang'.
 {
-  const CODE = '';
+  const CODE = 'hank-wang-nz';
   if (CODE) {
     const s = document.createElement('script');
     s.async = true; s.dataset.goatcounter = `https://${CODE}.goatcounter.com/count`; s.src = 'https://gc.zgo.at/count.js';

@@ -9,7 +9,7 @@ My personal site. Plain HTML, CSS and JavaScript, no build step.
 - **Photo:** save a square picture as `assets/photo.jpg` and uncomment the photo line in the About section of `index.html`.
 - **Resume:** replace `assets/Hank-Wang-resume.pdf` with a file of the same name.
 - **Video:** save `assets/intro.mp4` and a still as `assets/intro.jpg`, then uncomment the video lines in the About section.
-- **Visit counter:** sign up at goatcounter.com, then put your code in `CODE` at the top of `extras.js`. It uses no cookies. While `CODE` is empty nothing loads.
+- **Visit counter:** results are at hank-wang-nz.goatcounter.com. The account name is `CODE` at the top of `extras.js`; it uses no cookies, and nothing loads if `CODE` is empty.
 - **Custom domain:** replace `https://hankkk111.github.io/` in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ## The demos
