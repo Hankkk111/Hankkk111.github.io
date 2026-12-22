@@ -1,0 +1,26 @@
+:root{--blue:#2340c7;--dark:#08125a;--light:#c9d1f3;--mark:#ffe04a;--page:#fff;--ink:#10142a;--soft:#555b76;--line:#dde0ec;--link:#2340c7}
+@media(prefers-color-scheme:dark){:root{--page:#0f1220;--ink:#f3f4fa;--soft:#aeb4cc;--line:#2b3047;--link:#9db0ff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header{position:relative;color:#fff;padding:28px 24px 92px;background-color:var(--blue);background-image:repeating-linear-gradient(45deg,transparent 0 6.3px,rgb(255 255 255/.13) 6.3px 7.8px),repeating-linear-gradient(-45deg,transparent 0 6.3px,rgb(8 18 90/.35) 6.3px 7.8px)}
+header svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:64px;display:block}
+header .in,main{max-width:680px;margin:0 auto}
+.name{font-weight:650}
+h1{font:800 clamp(30px,7vw,42px)/1.15 ui-serif,"New York",Georgia,"Songti SC","Noto Serif CJK SC",serif;margin:26px 0 0;text-wrap:balance}
+main{padding:22px 24px 72px}
+h2{font:800 23px/1.3 ui-serif,"New York",Georgia,"Songti SC","Noto Serif CJK SC",serif;margin:38px 0 8px}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--link);text-underline-offset:3px}
+.soft{color:var(--soft);font-size:15px}
+.key{background:var(--mark);color:#10142a;padding:14px 18px;font-weight:600;border-radius:3px}
+.lang{display:flex;gap:18px;margin-bottom:22px}
+.lang button{all:unset;cursor:pointer;color:var(--link);min-height:44px;display:inline-flex;align-items:center}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--mark)}
+.lang button:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 20px;border-radius:14px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none;margin:10px 0 22px}
+.stamp{font:800 56px/1 ui-serif,"New York",Georgia,serif;margin:26px 0 0}
+ol.steps{padding-left:24px}
+[hidden]{display:none!important}

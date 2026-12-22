@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A friend invited you | Plain Post</title>
+<meta name="description" content="Plain Post explains English letters in your language.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<header>
+<div class="in">
+<div class="name">Plain Post</div>
+<p class="stamp" aria-hidden="true">+5</p>
+<h1 data-lang="en">A friend invited you to Plain Post</h1>
+<h1 data-lang="zh" lang="zh-Hans">朋友邀请你用“拍信”</h1>
+</div>
+<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 46 8.6Q50 9.4 54 8.6L100 0V10H0Z" fill="var(--page)"/></svg>
+</header>
+<main>
+<div class="lang" hidden><button value="en" type="button">English</button><button value="zh" type="button" lang="zh-Hans">简体中文</button></div>
+<div data-lang="en" lang="en">
+<p>Plain Post explains English letters in your language. Take a photo, and it tells you what the letter says, what to do and by when.</p>
+<p>Join with this link and you both get <strong>5 more free letters a month</strong>.</p>
+<div data-state="soon"><p class="key">Plain Post is not on the App Store yet. Keep this link and open it again when the app is out.</p></div>
+<div data-state="bad" hidden><p class="key">Part of this link is missing. Ask your friend to send it again.</p></div>
+<div data-state="ready" hidden>
+<h2>1. Get the app</h2>
+<a class="btn" data-store>Get Plain Post on the App Store</a>
+<h2>2. Come back here and accept</h2>
+<a class="btn" data-open>Accept the invite</a>
+<p class="soft">Open this page on your iPhone. Your friend’s letters are not shared with you, and yours are not shared with them.</p>
+</div>
+<p><a href="../support/">Help</a> &nbsp; <a href="../privacy/">Privacy policy</a></p>
+</div>
+<div data-lang="zh" lang="zh-Hans">
+<p>拍信用你的语言解释英文信。拍一张照片，它会告诉你信里说什么、要做什么、最晚哪天。</p>
+<p>用这个链接加入，你们两个每月都<strong>多 5 封免费的信</strong>。</p>
+<div data-state="soon"><p class="key">拍信还没有上架 App Store。先留着这个链接，上架后再打开。</p></div>
+<div data-state="bad" hidden><p class="key">这个链接不完整，请朋友再发一次。</p></div>
+<div data-state="ready" hidden>
+<h2>1. 先装 app</h2>
+<a class="btn" data-store>去 App Store 下载</a>
+<h2>2. 回到这一页，接受邀请</h2>
+<a class="btn" data-open>接受邀请</a>
+<p class="soft">请用 iPhone 打开这一页。你看不到朋友的信，朋友也看不到你的信。</p>
+</div>
+<p><a href="../support/">帮助</a> &nbsp; <a href="../privacy/">隐私政策</a></p>
+</div>
+</main>
+<script src="../page.js"></script>
+<script>
+// Fill this in when the app is on the App Store, for example https://apps.apple.com/app/id0000000000
+var STORE = '';
+(function () {
+  var code = (new URLSearchParams(location.search).get('i') || '').toUpperCase();
+  var good = /^[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{8}$/.test(code);
+  var state = !STORE ? 'soon' : good ? 'ready' : 'bad';
+  document.querySelectorAll('[data-state]').forEach(function (e) { e.hidden = e.dataset.state !== state; });
+  if (state !== 'ready') return;
+  document.querySelectorAll('[data-store]').forEach(function (e) { e.href = STORE; });
+  document.querySelectorAll('[data-open]').forEach(function (e) { e.href = 'plainpost://invite?i=' + code; });
+})();
+</script>
+</body>
+</html>
