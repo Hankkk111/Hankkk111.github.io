@@ -29,7 +29,7 @@
   "email": "mailto:wanghaohankza@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Auckland", "addressCountry": "NZ" },
   "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Auckland" },
-  "knowsAbout": ["Data analysis", "SQL", "Python", "Data modelling", "Dashboards", "C#", ".NET", "Java", "Spring Boot", "TypeScript", "Node.js", "React", "AWS", "Terraform"],
+  "knowsAbout": ["Data analysis", "SQL", "Python", "Data modelling", "Dashboards", "C#", ".NET", "Java", "Spring Boot", "TypeScript", "Node.js", "React", "Swift", "SwiftUI", "AWS", "Terraform"],
   "sameAs": ["https://www.linkedin.com/in/hank-wang-nz", "https://github.com/Hankkk111"]
 }
 </script>
@@ -88,7 +88,7 @@
   <div class="start wrap">
     <h2>Dive into the projects</h2>
     <p>These are my projects.</p>
-    <ul class="index"><li><a href="#price" style="--c:#ffd257">Price Advisor</a></li><li><a href="#retention" style="--c:#ff7d8e">Customer Retention Flows</a></li><li><a href="#christmas" style="--c:#7be3b0">Christmas Spending Study</a></li><li><a href="#visitor-insights" style="--c:#7fd4ff">Visitor Insights</a></li><li><a href="#knowledge" style="--c:#8ff0dc">AI Knowledge Assistant</a></li><li><a href="#booking" style="--c:#ffb27a">Appointment Booking</a></li><li><a href="#inventory" style="--c:#c9e88a">Inventory Management</a></li><li><a href="#blog" style="--c:#9ab8ff">Blog Platform API</a></li></ul>
+    <ul class="index"><li><a href="#price" style="--c:#ffd257">Price Advisor</a></li><li><a href="#retention" style="--c:#ff7d8e">Customer Retention Flows</a></li><li><a href="#plain-post" style="--c:#c7a6ff">Plain Post</a></li><li><a href="#christmas" style="--c:#7be3b0">Christmas Spending Study</a></li><li><a href="#visitor-insights" style="--c:#7fd4ff">Visitor Insights</a></li><li><a href="#knowledge" style="--c:#8ff0dc">AI Knowledge Assistant</a></li><li><a href="#booking" style="--c:#ffb27a">Appointment Booking</a></li><li><a href="#inventory" style="--c:#c9e88a">Inventory Management</a></li><li><a href="#blog" style="--c:#9ab8ff">Blog Platform API</a></li></ul>
   </div>
 
   <article class="project" id="price" data-shape="dollar" data-tint="#ffd257">
@@ -182,6 +182,45 @@
   </article>
 
   <div class="pass" data-beast="ray"><svg class="beast ray" viewBox="0 0 400 400" aria-hidden="true"><g class="flap"><path class="skin" d="M200 40C236 48 262 84 300 118c36 30 76 42 96 50-36 28-96 64-148 82-22 8-36 12-48 16-12-4-26-8-48-16C100 232 40 196 4 168c20-8 60-20 96-50 38-34 64-70 100-78z"/><path class="shade" d="M200 66c20 40 26 120 0 186-26-66-20-146 0-186z"/><g class="dots"><circle cx="150" cy="140" r="6"/><circle cx="126" cy="172" r="5"/><circle cx="168" cy="196" r="5"/><circle cx="250" cy="140" r="6"/><circle cx="274" cy="172" r="5"/><circle cx="232" cy="196" r="5"/><circle cx="96" cy="164" r="4"/><circle cx="304" cy="164" r="4"/></g><circle class="eye" cx="180" cy="84" r="5"/><circle class="eye" cx="220" cy="84" r="5"/></g><path class="whip" d="M200 262c6 40-10 70 4 130"/></svg></div>
+
+  <article class="project" id="plain-post" data-shape="envelope" data-tint="#c7a6ff">
+    <header class="head"><div class="pin wrap"><div class="say">
+      <h3>Plain Post</h3>
+      <p class="big">An iPhone app for people who find official English hard to read. Photograph a letter, and it says in your own language who wrote, what to do and by when.</p>
+      <p class="kind">My own app, in testing</p>
+      <p class="stack">Swift, SwiftUI, SwiftData, Vision, Foundation Models, Swift Testing</p>
+      <p class="links"><a href="plainpost/support/">Help page</a> <a href="plainpost/privacy/">Privacy policy</a></p>
+    </div></div></header>
+    <div class="body wrap">
+      <div class="media">
+      <figure class="reader" id="reader">
+        <h4>Which day is it due?</h4>
+        <div class="lines" role="group" aria-label="Lines from four letters">
+          <button type="button" aria-pressed="true" data-day="Tuesday 19 January 2027" data-why="One clear date, and it really is a Tuesday.">Payment must reach us by Tuesday 19 January 2027.</button>
+          <button type="button" aria-pressed="false" data-day="Wednesday 13 January 2027" data-why="Counted 28 days from the date in the line, not from today.">Fee payable within 28 days after 16 December 2026.</button>
+          <button type="button" aria-pressed="false" data-ask data-day="The app asks you" data-why="It could be 3 April or 4 March.">Pay by 03/04/2027.</button>
+          <button type="button" aria-pressed="false" data-ask data-day="The app asks you" data-why="That day is a Tuesday, so something in the letter is wrong.">Pay by Monday 19 January 2027.</button>
+        </div>
+        <p class="result" role="status"><b>Tuesday 19 January 2027</b> <span>One clear date, and it really is a Tuesday.</span></p>
+        <figcaption>Four cases from the app’s own tests. Pick a line to see what the app does with it.</figcaption>
+      </figure>
+      <figure>
+        <div class="phones" tabindex="0" role="region" aria-label="Three screens from the app">
+          <img src="assets/plain-post-home.jpg" width="603" height="1311" loading="lazy" alt="Home screen: a dental check-up with 9 days left on top, then a parking fine and a school form">
+          <img src="assets/plain-post-explained.jpg" width="603" height="1311" loading="lazy" alt="A parking fine explained in Spanish, with the letter’s own English words in yellow under each answer">
+          <img src="assets/plain-post-check.jpg" width="603" height="1311" loading="lazy" alt="The original letter with the sentence that gives the due date marked in yellow">
+        </div>
+        <figcaption>Real screens, with made-up letters and sample explanations. The app explains in eight languages.</figcaption>
+      </figure>
+      </div>
+      <div class="side"><ul class="points">
+        <li><strong>The AI never sets the date.</strong> It only points to the sentence. Tested rules work out the day, and when a line can be read two ways, the app asks.</li>
+        <li><strong>Every answer shows its source.</strong> The letter’s own words sit under each line. If a quote isn’t in the letter, the app says so.</li>
+        <li><strong>Letters aren’t collected.</strong> Reading and explaining run on the phone, and I have no server for them.</li>
+        <li><strong>A power bill broke it.</strong> Its columns were read one after another, so dates lost their amounts. The app now finds the white gaps on the page and reads row by row.</li>
+      </ul></div>
+    </div>
+  </article>
 
   <article class="project" id="christmas" data-shape="gift" data-tint="#7be3b0">
     <header class="head"><div class="pin wrap"><div class="say">
@@ -448,7 +487,7 @@ GROUP  BY ALL;</pre>
   </div>
   <svg class="bed" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="kelp" style="--d:0s" d="M120 200C94 149 144 106 116 30c-4 40 30 70 12 85s6 51 4 85z"/><path class="kelp" style="--d:-1.5s" d="M160 200C134 164 184 134 156 80c-4 40 30 70 12 60s6 36 4 60z"/><path class="kelp" style="--d:-3s" d="M206 200C180 155 230 118 202 50c-4 40 30 70 12 75s6 45 4 75z"/><path class="kelp" style="--d:-2s" d="M1330 200C1304 146 1354 101 1326 20c-4 40 30 70 12 90s6 54 4 90z"/><path class="kelp" style="--d:-0.6s" d="M1384 200C1358 161 1408 128 1380 70c-4 40 30 70 12 65s6 39 4 65z"/><path class="kelp" style="--d:-3.4s" d="M1430 200C1404 152 1454 112 1426 40c-4 40 30 70 12 80s6 48 4 80z"/><path class="kelp" style="--d:-1s" d="M1476 200C1450 167 1500 140 1472 90c-4 40 30 70 12 55s6 33 4 55z"/><path class="far" d="M0 170c200-40 380-30 560-6s360 26 560-8 320-20 480 10v100H0z"/><path class="near" d="M0 206c240-34 420-20 640 4s420 14 620-8 240-6 340 6v60H0z"/><path class="star" transform="translate(1130 206) rotate(12) scale(1.5)" d="M0-16C3-7 5-5 15-5 7 1 6 4 9 13 2 8-2 8-9 13-6 4-7 1-15-5-5-5-3-7 0-16z"/><path class="star" transform="translate(470 208) rotate(-20)" d="M0-16C3-7 5-5 15-5 7 1 6 4 9 13 2 8-2 8-9 13-6 4-7 1-15-5-5-5-3-7 0-16z"/></svg>
 </section>
-<nav class="rail" id="rail" aria-label="Projects"><p><b id="depth">0</b> m</p><a href="#price"><span>Price Advisor</span></a><a href="#retention"><span>Customer Retention Flows</span></a><a href="#christmas"><span>Christmas Spending Study</span></a><a href="#visitor-insights"><span>Visitor Insights</span></a><a href="#knowledge"><span>AI Knowledge Assistant</span></a><a href="#booking"><span>Appointment Booking</span></a><a href="#inventory"><span>Inventory Management</span></a><a href="#blog"><span>Blog Platform API</span></a></nav>
+<nav class="rail" id="rail" aria-label="Projects"><p><b id="depth">0</b> m</p><a href="#price"><span>Price Advisor</span></a><a href="#retention"><span>Customer Retention Flows</span></a><a href="#plain-post"><span>Plain Post</span></a><a href="#christmas"><span>Christmas Spending Study</span></a><a href="#visitor-insights"><span>Visitor Insights</span></a><a href="#knowledge"><span>AI Knowledge Assistant</span></a><a href="#booking"><span>Appointment Booking</span></a><a href="#inventory"><span>Inventory Management</span></a><a href="#blog"><span>Blog Platform API</span></a></nav>
 
 <section class="exp" id="experience">
   <div class="wrap">
@@ -498,6 +537,7 @@ GROUP  BY ALL;</pre>
       <tr><th scope="row">C#, .NET, Entity Framework Core</th><td>Appointment Booking, XINRONG</td></tr>
       <tr><th scope="row">Java, Spring Boot</th><td>Inventory Management, Class Bell, Paotongshu Primary School</td></tr>
       <tr><th scope="row">TypeScript, JavaScript, Node.js</th><td>AI Knowledge Assistant, Visitor Insights, Blog Platform API</td></tr>
+      <tr><th scope="row">Swift, SwiftUI</th><td>Plain Post</td></tr>
       <tr><th scope="row">React, Next.js, Tailwind CSS</th><td>Visitor Insights, AI Knowledge Assistant, Inventory Management, Appointment Booking</td></tr>
       <tr><th scope="row">Python, data pipelines, pytest</th><td>Visitor Insights pipeline, AI Knowledge Assistant deployment tests</td></tr>
       <tr><th scope="row">SQL Server, PostgreSQL, MongoDB, DuckDB</th><td>Appointment Booking, Inventory Management, Blog Platform API, Visitor Insights</td></tr>

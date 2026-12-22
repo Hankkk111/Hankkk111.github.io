@@ -25,6 +25,10 @@
     },
     hi(c) { c.font = '900 158px "Hanken Grotesk", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText('HI!', 118, 176); },
     question(c) { c.font = '900 270px "Hanken Grotesk", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText('?', 120, 218); },
+    envelope(c, cut) {
+      c.beginPath(); c.roundRect(4, 42, 232, 158, 16); c.fill();
+      cut(); c.lineWidth = 20; c.lineJoin = c.lineCap = 'round'; c.beginPath(); c.moveTo(14, 56); c.lineTo(120, 138); c.lineTo(226, 56); c.stroke();
+    },
     calendar(c, cut, back) {
       c.beginPath(); c.roundRect(20, 38, 200, 186, 20); c.fill();
       cut(); c.fillRect(20, 84, 200, 9); c.lineWidth = 24; c.lineJoin = c.lineCap = 'round'; c.beginPath(); c.moveTo(76, 158); c.lineTo(108, 190); c.lineTo(168, 126); c.stroke();

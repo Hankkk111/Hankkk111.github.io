@@ -232,6 +232,16 @@
   check();
 }
 
+// Plain Post: four lines from letters, and what the app makes of each.
+{
+  const box = document.getElementById('reader'), lines = [...box.querySelectorAll('button')], [day, why] = box.querySelector('.result').children;
+  for (const line of lines) line.addEventListener('click', () => {
+    for (const other of lines) other.setAttribute('aria-pressed', other === line);
+    day.textContent = line.dataset.day; why.textContent = line.dataset.why;
+    box.classList.toggle('asks', 'ask' in line.dataset);
+  });
+}
+
 // Copy the email address.
 {
   const button = document.getElementById('copy');

@@ -318,6 +318,18 @@ pre { margin: 0; overflow-x: auto; font: 500 14.5px/1.6 ui-monospace, SFMono-Reg
 .slots pre { margin-top: 12px; color: var(--soft); }
 .code pre { background: #01070f; color: #e9f4f8; border-radius: 6px; padding: clamp(20px, 3vw, 34px); }
 
+.reader { background: #eaf4f6; border-radius: 6px; padding: clamp(20px, 3vw, 36px); }
+.reader h4 { margin: 0 0 16px; font-size: 24px; letter-spacing: -.02em; }
+.lines { display: grid; gap: 8px; margin-bottom: 18px; }
+.lines button { font: inherit; font-size: 17px; line-height: 1.4; text-align: left; color: var(--ink); background: #fff; border: 1.5px solid #b9ced6; border-radius: 4px; padding: 11px 14px; min-height: 46px; cursor: pointer; }
+.lines button:hover { border-color: var(--deep); }
+.lines [aria-pressed="true"] { background: #ffe14d; border-color: #ffe14d; font-weight: 600; }
+.reader .result b { display: block; font-size: 24px; letter-spacing: -.01em; margin: 0 0 2px; } .reader.asks .result b { color: var(--red); }
+.reader .result { min-height: 5.4em; }
+.reader :focus-visible { outline-color: var(--red); }
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); }
+.phones img { height: auto; border-radius: clamp(16px, 2.4vw, 30px); }
+
 .small { padding-block: clamp(70px, 14vh, 150px) 40px; }
 .small h3 { font-size: clamp(28px, 3.4vw, 44px); margin-bottom: 26px; }
 .small ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(22px, 3vw, 40px); }
@@ -490,6 +502,7 @@ tbody th { font-weight: 700; width: 38%; } td { color: var(--soft); }
   .flow li::after { top: 6px; }
   .track > span { padding-inline: 5px; font-size: 13px; line-height: 24px; }
   .slots pre { font-size: 12.5px; }
+  .phones { grid-template-columns: repeat(3, 62%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; } .phones img { scroll-snap-align: start; box-shadow: none; }
   .code pre, .finds pre { font-size: 12.5px; }
   .demo { width: 100vw; height: 100dvh; border-radius: 0; } .demo h2 { font-size: 17px; } .demo .top { padding-left: 16px; } .demo .top a { display: none; }
   .peek b { right: 10px; bottom: 10px; padding: 9px 14px; }
