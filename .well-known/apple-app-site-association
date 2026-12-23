@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UYRWG6HS2N.io.github.hankkk111.plainpost.app"],
+        "components": [{ "/": "/plainpost/invite/*", "comment": "Invite links open the app" }]
+      }
+    ]
+  }
+}
